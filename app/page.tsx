@@ -3,17 +3,19 @@ import Link from "next/link";
 import Image from "next/image";
 import {
   ArrowUpRight,
-  FileCheck2,
+  MessageSquareText,
   ShieldCheck,
-  Clock,
-  HardHat,
-  Compass,
-  Wrench,
-  Calculator,
+  BellRing,
+  Landmark,
+  MapPin,
 } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
-import { servicesData } from "@/data/services";
-import { homeWhyChooseUs, homeFaqs } from "@/data/home";
+import {
+  homeServicesCards,
+  homeDifferentiators,
+  homeProcessSteps,
+  homeFaqs,
+} from "@/data/home";
 import { Reveal, RevealStagger, RevealItem } from "@/components/Reveal";
 import { GlowCard } from "@/components/GlowCard";
 import { JsonLd } from "@/components/JsonLd";
@@ -21,31 +23,48 @@ import { SheetLabel } from "@/components/drawing/SheetLabel";
 import { DimensionLine } from "@/components/drawing/DimensionLine";
 import { CropMarks } from "@/components/drawing/CropMarks";
 import { HeroSection } from "@/components/home/HeroSection";
-import { KeyTurnHandover } from "@/components/home/KeyTurnHandover";
+import { TrustStrip } from "@/components/home/TrustStrip";
 import { ScrollBuildHouse } from "@/components/home/ScrollBuildHouse";
 import { ServicesMarquee } from "@/components/home/ServicesMarquee";
-import { StatsSection } from "@/components/home/StatsSection";
-import { ProcessTimeline } from "@/components/home/ProcessTimeline";
 import { ProjectsHorizontalStrip } from "@/components/home/ProjectsHorizontalStrip";
-import { TestimonialsSlider } from "@/components/home/TestimonialsSlider";
 import { FaqAccordion } from "@/components/home/FaqAccordion";
+import { KeyTurnHandover } from "@/components/home/KeyTurnHandover";
 
 export const metadata: Metadata = {
-  title: `${siteConfig.name} | Turnkey Home Construction in Bangalore`,
+  title: {
+    absolute: "Gowin BuildWorks | Home Construction & Renovation Bangalore",
+  },
   description:
-    "Plot in. Keys out. Gowin Buildworks is a turnkey house construction company in Bangalore delivering architecture, approvals, civil, MEP, and interiors under one contract.",
+    "Build or renovate your property with Gowin BuildWorks. 20+ years of experience in home construction, turnkey projects and renovations across Bangalore.",
+  robots: {
+    index: true,
+    follow: true,
+  },
   alternates: {
     canonical: "/",
   },
+  openGraph: {
+    type: "website",
+    url: siteConfig.url,
+    title: "Gowin BuildWorks | Home Construction & Renovation Bangalore",
+    description:
+      "Build or renovate your property with Gowin BuildWorks. 20+ years of experience in home construction, turnkey projects and renovations across Bangalore.",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Gowin BuildWorks — Home Construction & Renovation Company in Bangalore",
+      },
+    ],
+  },
 };
 
-const iconMap = {
-  FileCheck2,
+const differentiatorIcons = {
+  MessageSquareText,
   ShieldCheck,
-  Clock,
-  HardHat,
-  Compass,
-  Wrench,
+  BellRing,
+  Landmark,
 };
 
 const faqSchema = {
@@ -69,14 +88,18 @@ export default function HomePage() {
       {/* 1. Full-Screen Video Hero */}
       <HeroSection />
 
-      {/* 2. Signature Section: The House That Builds As You Scroll + X-Ray */}
+      {/* 2. Trust Strip */}
+      <div id="trust-strip">
+        <TrustStrip />
+      </div>
+
+      {/* 3. Signature Scroll-Built House + X-Ray */}
       <ScrollBuildHouse />
 
-      {/* 3. Services Marquee + Stats */}
+      {/* 4. Services Marquee */}
       <ServicesMarquee />
-      <StatsSection />
 
-      {/* 4. Asymmetric About Snapshot */}
+      {/* 5. Introduction Section */}
       <section className="relative bg-cream bg-paper-grain py-20 sm:py-28">
         <div aria-hidden="true" className="bg-arch-grid pointer-events-none absolute inset-0" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
@@ -85,13 +108,13 @@ export default function HomePage() {
               <div className="relative pb-6 pr-6">
                 <div
                   aria-hidden="true"
-                  className="absolute bottom-0 right-0 left-8 top-8 rounded-2xl border border-blueprint/30 bg-blueprint/5"
+                  className="absolute bottom-0 left-8 right-0 top-8 rounded-2xl border border-blueprint/30 bg-blueprint/5"
                 />
                 <CropMarks>
                   <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-charcoal/15 shadow-xl">
                     <Image
                       src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=72"
-                      alt="Architectural blueprint review and modern residential construction in Bangalore"
+                      alt="Residential home construction and architectural planning in Bangalore"
                       fill
                       sizes="(max-width: 1024px) 100vw, 50vw"
                       className="object-cover"
@@ -100,10 +123,10 @@ export default function HomePage() {
                 </CropMarks>
                 <div className="absolute -bottom-2 left-4 z-10 rounded-lg border border-white/15 bg-charcoal px-5 py-3 text-cream shadow-lg">
                   <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-accent-bright">
-                    Built for Namma Bengaluru
+                    20+ Years Construction Experience
                   </p>
                   <p className="mt-0.5 text-sm font-medium">
-                    No surprises. Just sq ft and square deals.
+                    {siteConfig.tagline}
                   </p>
                 </div>
               </div>
@@ -112,16 +135,16 @@ export default function HomePage() {
 
           <div className="lg:col-span-6">
             <Reveal delay={0.1}>
-              <SheetLabel sheet="A-03" title="PHILOSOPHY" />
+              <SheetLabel sheet="A-03" title="ABOUT THE PRACTICE" />
               <h2 className="mt-4 font-serif text-3xl font-semibold leading-tight text-charcoal sm:text-4xl lg:text-5xl">
-                We build what’s behind the walls too.
+                Building Homes and Transforming Spaces Across Bangalore
               </h2>
               <p className="mt-5 text-base leading-relaxed text-muted-dark">
-                Building in Bangalore shouldn’t mean refereeing between your architect, mason, plumber, and electrician. As a single-point house construction company in Bangalore, we own every drawing, every concrete pour, and every concealed pipe.
+                Gowin BuildWorks is a professional construction and renovation company serving Bangalore with more than 20 years of experience in building homes and carrying out renovation works. Today, we are bringing that experience into a more organized and transparent way of working, making it easier for homeowners and businesses to plan, track and manage their construction projects.
               </p>
-              <DimensionLine label="100% TURNKEY ACCOUNTABILITY" className="my-6" />
+              <DimensionLine label="ONE RELIABLE CONSTRUCTION PARTNER" className="my-6" />
               <p className="text-base leading-relaxed text-muted-dark">
-                From geotechnical soil checks and BBMP/BDA plan coordination to pressure-tested plumbing and deep-cleaned handover—your only job is choosing the finishes.
+                From turnkey home construction and new house construction to renovation, waterproofing, roof and terrace heat-proofing, painting, plumbing, electrical and commercial building works, we provide practical construction solutions based on your requirements, budget and property.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -130,14 +153,14 @@ export default function HomePage() {
                   data-cursor="key"
                   className="btn-tape inline-flex items-center gap-2 rounded-lg bg-charcoal px-6 py-3.5 text-sm font-semibold text-cream transition-colors hover:bg-accent-cta"
                 >
-                  Our Story &amp; Standards
+                  About Gowin BuildWorks
                   <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
                 <Link
                   href="/process"
                   className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-charcoal underline decoration-accent decoration-2 underline-offset-4 hover:text-accent-ink"
                 >
-                  See 6-Stage Process
+                  See How We Work
                 </Link>
               </div>
             </Reveal>
@@ -145,15 +168,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. Asymmetric Services Grid with X-Ray Hover */}
+      {/* 6. Services Section (7 Cards) */}
       <section className="bg-charcoal py-20 text-cream sm:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="flex flex-col justify-between gap-6 border-b border-white/15 pb-8 md:flex-row md:items-end">
               <div className="max-w-2xl">
-                <SheetLabel sheet="A-04" title="DISCIPLINES" theme="dark" />
+                <SheetLabel sheet="A-04" title="SERVICES" theme="dark" />
                 <h2 className="mt-3 font-serif text-3xl font-semibold text-cream sm:text-4xl lg:text-5xl">
-                  Six trades. One drawing set.
+                  Our Construction &amp; Property Improvement Services
                 </h2>
               </div>
               <Link
@@ -167,49 +190,36 @@ export default function HomePage() {
             </div>
           </Reveal>
 
-          <RevealStagger className="mt-12 grid gap-7 md:grid-cols-2 lg:grid-cols-3">
-            {servicesData.map((service, index) => (
-              <RevealItem key={service.slug} className={index % 3 === 1 ? "lg:translate-y-6" : ""}>
-                <GlowCard className="group h-full rounded-2xl border border-white/10 bg-charcoal-light transition-transform duration-300 hover:-translate-y-1.5">
-                  <Link href={`/services/${service.slug}`} className="flex h-full flex-col">
-                    <div className="relative aspect-[16/10] overflow-hidden">
-                      <Image
-                        src={service.image}
-                        alt={service.imageAlt}
-                        fill
-                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                        className="object-cover transition-transform duration-500 group-hover:scale-105"
-                      />
-                      {/* X-Ray Blueprint Hover Overlay */}
-                      <div
-                        aria-hidden="true"
-                        className="bg-arch-grid-dark pointer-events-none absolute inset-0 bg-blueprint/45 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-                      />
-                      <span className="absolute left-3.5 top-3.5 rounded border border-white/20 bg-charcoal/85 px-2 py-0.5 font-mono text-[10px] font-semibold text-accent-bright">
+          <RevealStagger className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {homeServicesCards.map((service, index) => (
+              <RevealItem key={service.title}>
+                <GlowCard className="group h-full rounded-2xl border border-white/10 bg-charcoal-light p-7 transition-transform duration-300 hover:-translate-y-1">
+                  <div className="flex h-full flex-col justify-between">
+                    <div>
+                      <span className="font-mono text-xs font-semibold text-accent-bright">
                         0{index + 1}
                       </span>
+                      <h3 className="mt-3 font-serif text-2xl font-semibold text-cream">
+                        {service.title}
+                      </h3>
+                      <div
+                        aria-hidden="true"
+                        className="mt-3 h-0.5 w-10 bg-accent transition-all duration-300 group-hover:w-20"
+                      />
+                      <p className="mt-4 text-sm leading-relaxed text-cream/75">
+                        {service.description}
+                      </p>
                     </div>
 
-                    <div className="flex flex-1 flex-col justify-between p-6">
-                      <div>
-                        <h3 className="font-serif text-2xl font-semibold text-cream">
-                          {service.shortTitle}
-                        </h3>
-                        <div
-                          aria-hidden="true"
-                          className="mt-3 h-0.5 w-10 bg-accent transition-all duration-300 group-hover:w-20"
-                        />
-                        <p className="mt-3 text-sm leading-relaxed text-cream/75">
-                          {service.summary}
-                        </p>
-                      </div>
-
-                      <div className="mt-6 inline-flex items-center gap-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-accent-bright">
-                        View Scope
-                        <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                      </div>
-                    </div>
-                  </Link>
+                    <Link
+                      href={service.href}
+                      data-cursor="key"
+                      className="mt-6 inline-flex items-center gap-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-accent-bright hover:underline"
+                    >
+                      {service.cta}
+                      <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                    </Link>
+                  </div>
                 </GlowCard>
               </RevealItem>
             ))}
@@ -217,21 +227,27 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. Why Choose Us with Oversized Numbers */}
+      {/* 7. Differentiator Section: Construction Without the Guesswork */}
       <section className="bg-cream-dark bg-paper-grain py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
-            <div className="max-w-2xl">
-              <SheetLabel sheet="A-05" title="THE GOWIN STANDARD" />
+            <div className="max-w-3xl">
+              <SheetLabel sheet="A-05" title="WHY WORK WITH US" />
               <h2 className="mt-3 font-serif text-3xl font-semibold text-charcoal sm:text-4xl">
-                Built on sq ft, not excuses.
+                Construction Without the Guesswork
               </h2>
+              <p className="mt-4 text-base leading-relaxed text-muted-dark">
+                Building or renovating a property is a major investment. You should know what is happening, what comes next and how your project is progressing.
+              </p>
+              <p className="mt-3 text-base leading-relaxed text-muted-dark">
+                At Gowin BuildWorks, we focus on clear communication, quality execution and keeping clients informed throughout the project. Our goal is simple: make construction easier to understand and easier to manage.
+              </p>
             </div>
           </Reveal>
 
-          <RevealStagger className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {homeWhyChooseUs.map((item, idx) => {
-              const Icon = iconMap[item.icon];
+          <RevealStagger className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {homeDifferentiators.map((item, idx) => {
+              const Icon = differentiatorIcons[item.icon];
               return (
                 <RevealItem key={item.title}>
                   <GlowCard
@@ -263,48 +279,34 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. Animated Process Timeline */}
-      <section className="relative bg-charcoal py-20 text-cream sm:py-28">
-        <div aria-hidden="true" className="bg-arch-grid-dark pointer-events-none absolute inset-0" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      {/* 8. Digital / Modern Angle Section */}
+      <section className="border-y border-white/15 bg-charcoal py-16 text-cream sm:py-20">
+        <div className="mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
           <Reveal>
-            <div className="mx-auto max-w-2xl text-center">
-              <SheetLabel sheet="A-06" title="EXECUTION ROADMAP" theme="dark" />
-              <h2 className="mt-3 font-serif text-3xl font-semibold text-cream sm:text-4xl lg:text-5xl">
-                From first sketch to key handover.
-              </h2>
-              <p className="mt-4 text-base text-cream/75">
-                Milestone-linked schedules and documented engineering checks at every stage.
-              </p>
-            </div>
+            <SheetLabel sheet="A-06" title="MODERN PRACTICE" theme="dark" />
+            <h2 className="mt-4 font-serif text-3xl font-semibold text-cream sm:text-4xl">
+              Traditional Construction Experience. A More Modern Way of Working.
+            </h2>
+            <p className="mx-auto mt-5 max-w-3xl text-base leading-relaxed text-cream/80 sm:text-lg">
+              With decades of construction experience, Gowin BuildWorks is adopting a more organized and digital approach to project communication and customer experience. Our goal is to make construction clearer, more transparent and easier for clients to follow.
+            </p>
           </Reveal>
-
-          <div className="mt-14">
-            <ProcessTimeline />
-          </div>
-
-          <div className="mt-12 text-center">
-            <Link
-              href="/process"
-              className="inline-flex items-center gap-2 rounded-lg border border-white/20 px-6 py-3 text-sm font-semibold text-cream transition-colors hover:border-accent-bright hover:text-accent-bright"
-            >
-              Explore Detailed Stage Deliverables
-              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </div>
         </div>
       </section>
 
-      {/* 8. Horizontally Scrolling Projects Strip */}
-      <section className="bg-cream py-20 sm:py-28">
+      {/* 9. Projects Section */}
+      <section id="recent-work" className="bg-cream py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
               <div className="max-w-2xl">
-                <SheetLabel sheet="A-07" title="SELECTED WORKS" />
+                <SheetLabel sheet="A-07" title="RECENT WORK" />
                 <h2 className="mt-3 font-serif text-3xl font-semibold text-charcoal sm:text-4xl">
-                  Crafted across Bangalore’s neighborhoods.
+                  Our Recent Construction &amp; Renovation Work
                 </h2>
+                <p className="mt-3 text-base text-muted-dark">
+                  Explore examples of construction and renovation work completed by Gowin BuildWorks.
+                </p>
               </div>
               <Link
                 href="/projects"
@@ -323,57 +325,76 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 9. Plot-to-Key Cost Estimator Teaser */}
-      <section className="border-y border-charcoal/15 bg-blueprint py-16 text-cream">
-        <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 px-4 sm:px-6 lg:flex-row lg:items-center lg:px-8">
-          <div className="max-w-2xl">
-            <p className="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-cream/90">
-              A-08 / PLOT-TO-KEY ESTIMATOR
-            </p>
-            <h2 className="mt-2 font-serif text-3xl font-semibold text-cream sm:text-4xl">
-              Curious what your Bangalore plot will cost to build?
-            </h2>
-            <p className="mt-3 text-sm leading-relaxed text-cream/80 sm:text-base">
-              Run our interactive Plot-to-Key Estimator with your plot size, built-up area, and finish tier to see an indicative budget range in seconds.
-            </p>
-          </div>
-          <Link
-            href="/cost-estimator"
-            data-cursor="key"
-            className="btn-tape inline-flex shrink-0 items-center gap-2.5 rounded-lg bg-accent-cta px-7 py-4 text-sm font-semibold text-white shadow-lg transition-colors hover:bg-accent-ink"
-          >
-            <Calculator className="h-4 w-4" aria-hidden="true" />
-            Launch Cost Estimator
-            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
+      {/* 10. Process Section: How We Work */}
+      <section className="relative bg-charcoal py-20 text-cream sm:py-28">
+        <div aria-hidden="true" className="bg-arch-grid-dark pointer-events-none absolute inset-0" />
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <div className="flex flex-col justify-between gap-6 border-b border-white/15 pb-8 md:flex-row md:items-end">
+              <div>
+                <SheetLabel sheet="A-08" title="PROCESS" theme="dark" />
+                <h2 className="mt-3 font-serif text-3xl font-semibold text-cream sm:text-4xl lg:text-5xl">
+                  How We Work
+                </h2>
+              </div>
+              <Link
+                href="/process"
+                className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-[0.2em] text-accent-bright hover:underline"
+              >
+                Detailed Process
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            </div>
+          </Reveal>
+
+          <RevealStagger className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {homeProcessSteps.map((item) => (
+              <RevealItem key={item.step}>
+                <div className="h-full rounded-2xl border border-white/10 bg-charcoal-light p-7">
+                  <span className="font-serif text-4xl font-semibold text-accent-bright">
+                    {item.step}
+                  </span>
+                  <h3 className="mt-4 font-serif text-xl font-semibold text-cream">
+                    {item.title}
+                  </h3>
+                  <p className="mt-2.5 text-sm leading-relaxed text-cream/75">
+                    {item.description}
+                  </p>
+                </div>
+              </RevealItem>
+            ))}
+          </RevealStagger>
         </div>
       </section>
 
-      {/* 10. Testimonials Slider */}
-      <section className="bg-charcoal py-20 text-cream sm:py-24">
+      {/* 11. Service Area / Local SEO Section */}
+      <section className="bg-cream-dark py-16 sm:py-20">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <Reveal>
-            <div className="mb-10 text-center">
-              <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-accent-bright">
-                Client Perspectives (Editable Placeholders)
-              </p>
-              <h2 className="mt-3 font-serif text-3xl font-semibold text-cream sm:text-4xl">
-                Built on trust and transparent communication.
+            <div className="rounded-2xl border border-charcoal/15 bg-white p-8 shadow-sm sm:p-12">
+              <div className="flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-[0.2em] text-accent-ink">
+                <MapPin className="h-4 w-4" aria-hidden="true" />
+                Bengaluru, Karnataka
+              </div>
+              <h2 className="mt-3 font-serif text-3xl font-semibold text-charcoal sm:text-4xl">
+                Serving Homeowners and Businesses Across Bangalore
               </h2>
+              <p className="mt-4 text-base leading-relaxed text-muted-dark">
+                Gowin BuildWorks provides home construction, turnkey construction, renovation and related building services across Bangalore. Whether you are building a new home, renovating an existing property or planning commercial construction, our team can help you plan and execute your project.
+              </p>
             </div>
-            <TestimonialsSlider />
           </Reveal>
         </div>
       </section>
 
-      {/* 11. FAQ Accordion */}
-      <section className="bg-cream-dark py-20 sm:py-28">
+      {/* 12. FAQ Section */}
+      <section className="bg-cream py-20 sm:py-24">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="text-center">
               <SheetLabel sheet="A-09" title="COMMON QUESTIONS" />
               <h2 className="mt-3 font-serif text-3xl font-semibold text-charcoal sm:text-4xl">
-                Answers for Bangalore plot owners.
+                Frequently Asked Questions
               </h2>
             </div>
 
@@ -384,19 +405,36 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 12. Final CTA with Enquiry Form (Replaced by Key-Turn Handover in Phase 5) */}
-      <section className="relative bg-charcoal py-20 text-cream sm:py-28">
+      {/* 13. Final CTA with Key-Turn Handover */}
+      <section id="handover-cta" className="relative bg-charcoal py-20 text-cream sm:py-28">
         <div aria-hidden="true" className="bg-arch-grid-dark pointer-events-none absolute inset-0" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-5">
             <Reveal>
-              <SheetLabel sheet="A-10" title="HANDOVER & ENQUIRY" theme="dark" />
+              <SheetLabel sheet="A-10" title="START YOUR PROJECT" theme="dark" />
               <h2 className="mt-3 font-serif text-3xl font-semibold text-cream sm:text-4xl">
-                Ready to discuss your Bangalore plot?
+                Planning to Build or Renovate in Bangalore?
               </h2>
               <p className="mt-4 text-base leading-relaxed text-cream/75">
-                Share your plot location and project goals. Our engineering lead will schedule a site visit and prepare an itemized turnkey estimate.
+                Tell us about your property and what you want to build, renovate or improve. We’ll discuss your requirements and help you understand the next steps.
               </p>
+
+              <div className="mt-8 flex flex-wrap items-center gap-4">
+                <Link
+                  href="/cost-estimator"
+                  data-cursor="key"
+                  className="btn-tape inline-flex items-center gap-2 rounded-lg bg-accent-cta px-6 py-3.5 text-sm font-semibold text-white shadow-lg transition-colors hover:bg-accent-ink"
+                >
+                  Get a Project Estimate
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 rounded-lg border border-white/25 px-6 py-3.5 text-sm font-semibold text-cream transition-colors hover:border-accent-bright hover:text-accent-bright"
+                >
+                  Contact Gowin BuildWorks
+                </Link>
+              </div>
             </Reveal>
           </div>
 

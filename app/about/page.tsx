@@ -73,7 +73,7 @@ const milestones = [
     year: "[Year 3 — Placeholder]",
     title: "Expanded Turnkey MEP & Interiors",
     description:
-      "Brought plumbing, electrical, and architectural finishing in-house for seamless site coordination.",
+      "Unified plumbing, electrical, and architectural finishing workflows for smoother site coordination.",
   },
   {
     year: "[Present — Placeholder]",

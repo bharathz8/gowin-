@@ -101,17 +101,17 @@ export function KeyTurnHandover({
             </div>
 
             <p className="mt-5 font-mono text-[11px] uppercase tracking-[0.22em] text-accent-bright">
-              Plot In • Keys Out
+              Gowin BuildWorks • Bangalore
             </p>
             <h3 className="mt-2 font-serif text-2xl font-semibold">
-              Unlock Your Free Consultation
+              Request a Project Estimate
             </h3>
             <p
               className={`mt-2 max-w-sm text-sm ${
                 isDark ? "text-cream/75" : "text-muted-dark"
               }`}
             >
-              Turn the key to open the project brief and get an itemized turnkey estimate for your Bangalore plot.
+              Turn the key to share your property details and discuss the scope and estimate for your project.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-4">

@@ -1,87 +1,179 @@
-export const homeWhyChooseUs = [
+export const homeTrustItems = [
+  "20+ Years of Construction Experience",
+  "Serving Bangalore",
+  "Home Construction & Renovation",
+  "Transparent Communication",
+  "Regular Project Updates",
+] as const;
+
+export const homeServicesCards = [
   {
-    title: "Transparent Pricing",
+    title: "Turnkey Home Construction",
     description:
-      "Itemized Bill of Quantities with locked brand specifications before work starts—no mid-project surprise escalations.",
-    icon: "FileCheck2",
+      "End-to-end construction support for building your new home in Bangalore, with coordinated execution from planning through completion.",
+    cta: "Explore Home Construction",
+    href: "/services/residential-construction",
   },
   {
-    title: "Quality Materials",
+    title: "Home Construction",
     description:
-      "IS-certified steel, grade-verified cement, FRLS wiring, and pressure-tested piping with batch verification on site.",
+      "Build your new home with a focus on quality workmanship, transparent communication and regular project updates.",
+    cta: "Build Your Home",
+    href: "/services/residential-construction",
+  },
+  {
+    title: "Home Renovation",
+    description:
+      "Transform your existing home with renovation, repair and improvement works tailored to your property and requirements.",
+    cta: "Explore Renovation",
+    href: "/services/renovation-remodeling",
+  },
+  {
+    title: "Commercial Construction",
+    description:
+      "Construction solutions for commercial properties and business spaces across Bangalore.",
+    cta: "Explore Commercial Construction",
+    href: "/services/commercial-construction",
+  },
+  {
+    title: "Waterproofing",
+    description:
+      "Protect your property from leaks, seepage and moisture with professional waterproofing solutions.",
+    cta: "Explore Waterproofing",
+    href: "/services/renovation-remodeling",
+  },
+  {
+    title: "Roof & Terrace Heat-Proofing",
+    description:
+      "Reduce roof heat and improve indoor comfort with practical heat-proofing solutions for roofs and terraces.",
+    cta: "Explore Heat-Proofing",
+    href: "/services/renovation-remodeling",
+  },
+  {
+    title: "Painting",
+    description:
+      "Interior and exterior painting solutions to refresh, protect and improve the appearance of your property.",
+    cta: "Explore Painting",
+    href: "/services/interior-finishing",
+  },
+  {
+    title: "Plumbing",
+    description:
+      "Plumbing installation, repairs and upgrades for residential and commercial properties.",
+    cta: "Explore Plumbing",
+    href: "/services/plumbing-services",
+  },
+  {
+    title: "Electrical",
+    description:
+      "Electrical installation, repairs and upgrades for construction and renovation projects.",
+    cta: "Explore Electrical",
+    href: "/services/electrical-services",
+  },
+] as const;
+
+export const homeDifferentiators = [
+  {
+    title: "Transparent Communication",
+    description:
+      "Clear communication throughout your project so you stay informed about progress and important decisions.",
+    icon: "MessageSquareText",
+  },
+  {
+    title: "Quality-Focused Work",
+    description:
+      "We focus on practical execution and workmanship that delivers lasting value.",
     icon: "ShieldCheck",
   },
   {
-    title: "On-Time Delivery",
+    title: "Regular Project Updates",
     description:
-      "Milestone-tracked construction schedules with proactive material procurement so your project stays on calendar.",
-    icon: "Clock",
+      "Stay informed about your project's progress through regular updates and project communication.",
+    icon: "BellRing",
   },
   {
-    title: "Dedicated Site Engineer",
+    title: "20+ Years of Construction Experience",
     description:
-      "A qualified civil engineer oversees daily execution, curing discipline, and quality checklists—plus weekly updates for you.",
-    icon: "HardHat",
+      "With more than 20 years of experience in construction and renovation, Gowin BuildWorks brings practical knowledge and hands-on experience to residential and commercial projects across Bangalore.",
+    icon: "Landmark",
+  },
+] as const;
+
+export const homeProcessSteps = [
+  {
+    step: "01",
+    title: "Tell Us About Your Project",
+    description: "Understand the property, requirements and scope.",
   },
   {
-    title: "End-to-End Turnkey Service",
+    step: "02",
+    title: "Plan & Estimate",
     description:
-      "Architecture, structural design, approvals coordination, civil work, MEP, and interiors managed under one accountable roof.",
-    icon: "Compass",
+      "Discuss the work required and develop the project scope and estimate.",
   },
   {
-    title: "Post-Handover Support",
+    step: "03",
+    title: "Construction or Renovation",
     description:
-      "Complete as-built MEP drawings, manufacturer warranty dossiers, and responsive post-handover defect-liability care.",
-    icon: "Wrench",
+      "Execute the agreed work with regular communication throughout the project.",
+  },
+  {
+    step: "04",
+    title: "Complete & Handover",
+    description: "Finish the planned work and review the completed project.",
   },
 ] as const;
 
 export const homeTestimonials = [
   {
     quote:
-      "Having one team handle architecture, BBMP coordination, civil work, and interiors saved us months of coordination stress. Weekly site updates kept us informed even while traveling.",
+      "Having one team handle construction, plumbing, electrical, and finishing saved us months of coordination stress. Regular project updates kept us informed at every stage.",
     name: "[Homeowner Name — Placeholder]",
-    project: "Independent Residence, Whitefield",
+    project: "Residential Home Construction, Bangalore",
   },
   {
     quote:
-      "The itemized BOQ gave us complete clarity on where every rupee went. Their site engineer was meticulous about concrete curing and concealed plumbing pressure tests.",
+      "Clear communication gave us complete clarity on the scope and progress of our project from start to handover.",
     name: "[Client Name — Placeholder]",
-    project: "Turnkey Home, JP Nagar",
+    project: "Turnkey Home Project, Bangalore",
   },
   {
     quote:
-      "We engaged Gowin Buildworks to renovate our 20-year-old family house. They solved long-standing terrace seepage and opened up the living space cleanly.",
+      "We engaged Gowin BuildWorks to renovate our home. They handled the civil, waterproofing, and painting works cleanly.",
     name: "[Homeowner Name — Placeholder]",
-    project: "Home Renovation, HSR Layout",
+    project: "Home Renovation, Bangalore",
   },
 ];
 
 export const homeFaqs = [
   {
-    question: "What is turnkey home construction, and how does it work with Gowin Buildworks?",
+    question: "Do you provide home construction services in Bangalore?",
     answer:
-      "Turnkey home construction means Gowin Buildworks takes single-point responsibility for everything—architectural plans, structural engineering, approvals coordination, material procurement, civil construction, plumbing, electrical, waterproofing, and final finishing—so you step into a move-in-ready home.",
+      "Yes. Gowin BuildWorks provides home construction and turnkey construction services across Bangalore.",
   },
   {
-    question: "How is the construction cost calculated in Bangalore?",
+    question: "Do you handle complete home renovations?",
     answer:
-      "Costs depend on built-up area, soil and foundation requirements, structural complexity, and your chosen material and finishing specifications. After a site visit and brief, we provide an itemized BOQ so you can compare specifications transparently.",
+      "Yes. We handle renovation projects along with related construction, waterproofing, painting, plumbing and electrical works based on the project's requirements.",
   },
   {
-    question: "Do you help with BBMP or BDA building plan approvals?",
+    question: "Do you provide turnkey home construction?",
     answer:
-      "Yes. Our architectural team prepares sanction-ready drawings aligned with Bangalore bye-laws and coordinates the plan approval workflow alongside your project documentation.",
+      "Yes. We provide turnkey home construction services for customers looking for a coordinated construction solution.",
   },
   {
-    question: "How do I track progress if I live outside Bangalore or work full-time?",
+    question: "Do you work on commercial construction projects?",
     answer:
-      "Your dedicated site engineer shares structured weekly photo and milestone updates via WhatsApp and email, alongside scheduled walk-throughs at key structural and finishing stages.",
+      "Yes. Gowin BuildWorks also takes up commercial building and related construction works in Bangalore.",
+  },
+  {
+    question: "How much does home construction cost in Bangalore?",
+    answer:
+      "Construction cost depends on factors such as plot size, built-up area, design, materials, specifications, finishes and project requirements. Contact us to discuss your project and receive an estimate based on your requirements.",
   },
   {
     question: "Which areas of Bangalore do you serve?",
     answer:
-      "We execute residential, commercial, and renovation projects across Bangalore—including Whitefield, Sarjapur Road, HSR Layout, Yelahanka, Electronic City, JP Nagar, Hebbal, Kanakapura Road, and central neighborhoods.",
+      "We serve customers across Bangalore and take up residential and commercial construction and renovation projects based on the project requirements.",
   },
 ];

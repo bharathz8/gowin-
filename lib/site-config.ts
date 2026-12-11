@@ -1,9 +1,9 @@
 export const siteConfig = {
-  name: "Gowin Buildworks",
-  tagline: "Turnkey Home Construction in Bangalore",
+  name: "Gowin BuildWorks",
+  tagline: "Building Homes. Delivering Trust.",
   description:
-    "Gowin Buildworks is a premier turnkey home construction company in Bangalore delivering architectural design, residential and commercial construction, renovation, plumbing, electrical, and interior finishing under one roof.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://gowinbuildworks.com",
+    "Build or renovate your property with Gowin BuildWorks. 20+ years of experience in home construction, turnkey projects and renovations across Bangalore.",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://gowin-buildworks.vercel.app",
   gaId: process.env.NEXT_PUBLIC_GA_ID || "",
   gscVerification: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "",
 

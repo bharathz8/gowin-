@@ -12,17 +12,6 @@ const serviceLinks = [
   { label: "Interior & Finishing", href: "/services/interior-finishing" },
 ];
 
-const areaLinks = [
-  { label: "Whitefield", href: "/areas/whitefield" },
-  { label: "Sarjapur Road", href: "/areas/sarjapur-road" },
-  { label: "HSR Layout", href: "/areas/hsr-layout" },
-  { label: "Yelahanka", href: "/areas/yelahanka" },
-  { label: "Electronic City", href: "/areas/electronic-city" },
-  { label: "JP Nagar", href: "/areas/jp-nagar" },
-  { label: "Hebbal", href: "/areas/hebbal" },
-  { label: "Kanakapura Road", href: "/areas/kanakapura-road" },
-];
-
 export function Footer() {
   return (
     <footer className="border-t border-white/15 bg-charcoal text-cream">
@@ -240,31 +229,10 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Service Areas Strip */}
-          <div className="border-b border-white/15 px-6 py-4">
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-[11px] text-cream/70">
-              <span className="font-semibold uppercase tracking-[0.2em] text-accent-bright">
-                BLR Zones:
-              </span>
-              {areaLinks.map((area, index) => (
-                <span key={area.href} className="inline-flex items-center gap-4">
-                  <Link href={area.href} className="hover:text-accent-bright">
-                    {area.label}
-                  </Link>
-                  {index < areaLinks.length - 1 && (
-                    <span aria-hidden="true" className="text-white/20">
-                      /
-                    </span>
-                  )}
-                </span>
-              ))}
-            </div>
-          </div>
-
           {/* Bottom Legal Stamp */}
           <div className="flex flex-col items-start justify-between gap-3 px-6 py-4 font-mono text-[11px] text-cream/60 sm:flex-row sm:items-center">
             <p>
-              © {siteConfig.copyrightYear} {siteConfig.name} • REV 01 • BUILT FOR NAMMA BENGALURU
+              © {siteConfig.copyrightYear} {siteConfig.name} • SERVING ALL ACROSS BANGALORE
             </p>
             <div className="flex items-center gap-6">
               <Link href="/privacy-policy" className="hover:text-cream">

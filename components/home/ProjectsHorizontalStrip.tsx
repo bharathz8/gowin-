@@ -88,13 +88,13 @@ export function ProjectsHorizontalStrip() {
                   </div>
 
                   <div className="mt-5 flex items-center justify-between border-t border-charcoal/10 pt-4 font-mono text-[11px] text-muted-dark">
-                    <span>PLOT: {project.plotSize}</span>
+                    <span>BANGALORE</span>
                     <Link
                       href={`/projects/${project.slug}`}
                       data-cursor="key"
                       className="inline-flex items-center gap-1 font-semibold uppercase tracking-wider text-accent-ink hover:underline"
                     >
-                      Sheet
+                      View Project
                       <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </Link>
                   </div>
