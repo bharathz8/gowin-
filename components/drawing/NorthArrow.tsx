@@ -19,7 +19,7 @@ export function NorthArrow({ className = "" }: { className?: string }) {
           strokeWidth="1"
           strokeOpacity="0.45"
         />
-        <path d="M12 3.5L15.5 14L12 11.8L8.5 14L12 3.5Z" fill="#E8590C" />
+        <path d="M12 3.5L15.5 14L12 11.8L8.5 14L12 3.5Z" fill="#B88A3B" />
       </svg>
       <span>N / BLR</span>
     </div>

@@ -53,7 +53,7 @@ export function Footer() {
                     />
                     <path
                       d="M8 20V13H16V20"
-                      stroke="#F7F4EF"
+                      stroke="#F6F3EB"
                       strokeWidth="1.5"
                       strokeLinecap="square"
                     />

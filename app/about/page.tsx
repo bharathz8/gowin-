@@ -111,7 +111,7 @@ export default function AboutPage() {
             <Reveal>
               <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-cream-border shadow-lg">
                 <Image
-                  src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=72"
                   alt="Civil engineering team reviewing construction quality on site"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"

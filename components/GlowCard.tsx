@@ -11,7 +11,7 @@ interface GlowCardProps {
 export function GlowCard({
   children,
   className = "",
-  glowColor = "rgba(232, 89, 12, 0.12)",
+  glowColor = "rgba(184, 138, 59, 0.14)",
 }: GlowCardProps) {
   const [coords, setCoords] = useState({ x: 0, y: 0 });
   const [isHovered, setIsHovered] = useState(false);

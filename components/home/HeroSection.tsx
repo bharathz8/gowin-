@@ -13,13 +13,26 @@ export function HeroSection() {
   const [videoReady, setVideoReady] = useState(false);
 
   useEffect(() => {
+    const conn = (
+      navigator as Navigator & {
+        connection?: { saveData?: boolean; effectiveType?: string };
+      }
+    ).connection;
+    if (
+      conn?.saveData ||
+      conn?.effectiveType === "slow-2g" ||
+      conn?.effectiveType === "2g"
+    ) {
+      return;
+    }
+
     let mounted = false;
     const mount = () => {
       if (mounted) return;
       mounted = true;
       setMountVideo(true);
     };
-    const timer = window.setTimeout(mount, 3800);
+    const timer = window.setTimeout(mount, 1200);
     window.addEventListener("pointerdown", mount, { once: true, passive: true });
     window.addEventListener("scroll", mount, { once: true, passive: true });
     return () => {
@@ -81,7 +94,7 @@ export function HeroSection() {
           y="1"
           width="1198"
           height="698"
-          stroke="rgba(247,244,239,0.16)"
+          stroke="rgba(246,243,235,0.16)"
           strokeWidth="1"
           strokeDasharray="6 6"
           initial={{ pathLength: 0 }}
@@ -93,7 +106,7 @@ export function HeroSection() {
           y1="88"
           x2="1200"
           y2="88"
-          stroke="rgba(232,89,12,0.22)"
+          stroke="rgba(184,138,59,0.32)"
           strokeWidth="1"
           initial={{ pathLength: 0 }}
           animate={{ pathLength: 1 }}
@@ -198,7 +211,7 @@ export function HeroSection() {
           transition={{ duration: 2.2, repeat: Infinity, ease: "easeInOut" }}
         >
           <line x1="9" y1="0" x2="9" y2="27" stroke="currentColor" strokeWidth="1" />
-          <path d="M9 39L14 29H4L9 39Z" fill="#E8590C" />
+          <path d="M9 39L14 29H4L9 39Z" fill="#B88A3B" />
         </motion.svg>
       </a>
     </section>

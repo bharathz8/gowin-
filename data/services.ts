@@ -40,7 +40,7 @@ export const servicesData: ServiceItem[] = [
     metaDescription:
       "Trusted residential construction in Bangalore. Gowin Buildworks delivers custom turnkey homes with transparent BOQ pricing, dedicated site engineers, and on-time handover.",
     image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=72",
     imageAlt: "Modern independent residential home constructed in Bangalore",
     whatsIncluded: [
       "Architectural floor plans, 3D elevation renders, and structural engineering drawings",
@@ -110,7 +110,7 @@ export const servicesData: ServiceItem[] = [
     metaDescription:
       "Commercial construction in Bangalore for offices, retail spaces, and clinics. Engineered structures, MEP integration, and schedule-driven turnkey delivery.",
     image:
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=72",
     imageAlt: "Modern commercial building facade in Bangalore",
     whatsIncluded: [
       "Commercial space planning, structural grid engineering, and parking layout optimization",
@@ -175,7 +175,7 @@ export const servicesData: ServiceItem[] = [
     metaDescription:
       "Complete home renovation in Bangalore. Structural remodeling, kitchen and bathroom upgrades, waterproofing, and facade makeovers by Gowin Buildworks.",
     image:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=72",
     imageAlt: "Renovated modern living room interior in Bangalore",
     whatsIncluded: [
       "Structural condition audit before any wall demolition or opening modification",
@@ -240,7 +240,7 @@ export const servicesData: ServiceItem[] = [
     metaDescription:
       "Reliable plumbing contractors in Bangalore for new builds and renovations. CPVC/UPVC piping, hydro-pneumatic pumps, rainwater harvesting, and sanitaryware fitting.",
     image:
-      "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=72",
     imageAlt: "Modern bathroom with precision concealed plumbing and fixtures",
     whatsIncluded: [
       "Concealed hot and cold water lines using insulated CPVC/PPR piping",
@@ -305,7 +305,7 @@ export const servicesData: ServiceItem[] = [
     metaDescription:
       "Licensed electrical contractors in Bangalore for residential and commercial buildings. Concealed wiring, earthing, DB panels, and smart home readiness.",
     image:
-      "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=72",
     imageAlt: "Precision electrical distribution and modern architectural lighting",
     whatsIncluded: [
       "Room-by-room electrical load calculation and circuit segregation",
@@ -370,7 +370,7 @@ export const servicesData: ServiceItem[] = [
     metaDescription:
       "Turnkey interior and architectural finishing in Bangalore. Custom kitchens, wardrobes, stone flooring, false ceilings, and lighting integrated with construction.",
     image:
-      "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=72",
     imageAlt: "Architectural interior finishing with warm wood and stone textures",
     whatsIncluded: [
       "2D/3D interior mood boards, material palettes, and lighting concepts",

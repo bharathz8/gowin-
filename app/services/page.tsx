@@ -43,7 +43,7 @@ export default function ServicesPage() {
             {servicesData.map((service) => (
               <RevealItem key={service.slug}>
                 <GlowCard
-                  glowColor="rgba(232, 89, 12, 0.08)"
+                  glowColor="rgba(184, 138, 59, 0.1)"
                   className="group flex h-full flex-col rounded-2xl border border-cream-border bg-white shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl"
                 >
                   <Link href={`/services/${service.slug}`} className="flex h-full flex-col">

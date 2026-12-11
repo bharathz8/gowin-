@@ -88,7 +88,7 @@ export function ScrollBuildHouse() {
               <div
                 className={`relative overflow-hidden rounded-2xl border p-4 transition-colors duration-500 sm:p-6 ${
                   xray
-                    ? "border-blueprint bg-[#0C1829] text-cream"
+                    ? "border-charcoal bg-[#0B1F33] text-cream"
                     : "border-charcoal/15 bg-white text-charcoal shadow-sm"
                 }`}
               >
@@ -106,7 +106,7 @@ export function ScrollBuildHouse() {
                   <defs>
                     <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
                       <stop offset="0%" stopColor="#FBBF24" stopOpacity="0.85" />
-                      <stop offset="100%" stopColor="#E8590C" stopOpacity="0" />
+                      <stop offset="100%" stopColor="#B88A3B" stopOpacity="0" />
                     </radialGradient>
                   </defs>
 
@@ -120,31 +120,31 @@ export function ScrollBuildHouse() {
                       y1="340"
                       x2="600"
                       y2="340"
-                      stroke={xray ? "#60A5FA" : "#1E3A5F"}
+                      stroke={xray ? "#60A5FA" : "#0B1F33"}
                       strokeWidth="1.5"
                       strokeDasharray="6 4"
                     />
                     {/* Corner Pegs */}
-                    <circle cx="65" cy="340" r="4" fill="#E8590C" />
-                    <circle cx="575" cy="340" r="4" fill="#E8590C" />
+                    <circle cx="65" cy="340" r="4" fill="#B88A3B" />
+                    <circle cx="575" cy="340" r="4" fill="#B88A3B" />
                     {/* Dimension Line */}
                     <line
                       x1="65"
                       y1="368"
                       x2="575"
                       y2="368"
-                      stroke={xray ? "#93C5FD" : "#525866"}
+                      stroke={xray ? "#93C5FD" : "#4A4A4A"}
                       strokeWidth="1"
                     />
-                    <line x1="65" y1="362" x2="65" y2="374" stroke="#E8590C" strokeWidth="1.5" />
-                    <line x1="575" y1="362" x2="575" y2="374" stroke="#E8590C" strokeWidth="1.5" />
+                    <line x1="65" y1="362" x2="65" y2="374" stroke="#B88A3B" strokeWidth="1.5" />
+                    <line x1="575" y1="362" x2="575" y2="374" stroke="#B88A3B" strokeWidth="1.5" />
                     <text
                       x="320"
                       y="384"
                       textAnchor="middle"
                       fontSize="11"
                       fontFamily="monospace"
-                      fill={xray ? "#93C5FD" : "#525866"}
+                      fill={xray ? "#93C5FD" : "#4A4A4A"}
                     >
                       PLOT BOUNDARY &amp; SETBACK LINE
                     </text>
@@ -156,15 +156,15 @@ export function ScrollBuildHouse() {
                     style={{ opacity: layerVisible(2) ? 1 : 0 }}
                   >
                     {/* Footing pads */}
-                    <rect x="112" y="330" width="36" height="14" fill={xray ? "#1E3A5F" : "#D6CFC4"} stroke={xray ? "#60A5FA" : "#0F1115"} strokeWidth="1.5" />
-                    <rect x="282" y="330" width="36" height="14" fill={xray ? "#1E3A5F" : "#D6CFC4"} stroke={xray ? "#60A5FA" : "#0F1115"} strokeWidth="1.5" />
-                    <rect x="492" y="330" width="36" height="14" fill={xray ? "#1E3A5F" : "#D6CFC4"} stroke={xray ? "#60A5FA" : "#0F1115"} strokeWidth="1.5" />
+                    <rect x="112" y="330" width="36" height="14" fill={xray ? "#122B45" : "#DDD5C5"} stroke={xray ? "#60A5FA" : "#0B1F33"} strokeWidth="1.5" />
+                    <rect x="282" y="330" width="36" height="14" fill={xray ? "#122B45" : "#DDD5C5"} stroke={xray ? "#60A5FA" : "#0B1F33"} strokeWidth="1.5" />
+                    <rect x="492" y="330" width="36" height="14" fill={xray ? "#122B45" : "#DDD5C5"} stroke={xray ? "#60A5FA" : "#0B1F33"} strokeWidth="1.5" />
                     {/* Plinth Beam */}
-                    <rect x="115" y="316" width="410" height="14" fill={xray ? "#1E3A5F" : "#E5DFD5"} stroke={xray ? "#60A5FA" : "#0F1115"} strokeWidth="1.5" />
+                    <rect x="115" y="316" width="410" height="14" fill={xray ? "#122B45" : "#EDE7D9"} stroke={xray ? "#60A5FA" : "#0B1F33"} strokeWidth="1.5" />
                     {/* Columns */}
-                    <rect x="124" y="136" width="12" height="180" fill={xray ? "#1E3A5F" : "#E5DFD5"} stroke={xray ? "#60A5FA" : "#0F1115"} strokeWidth="1.5" />
-                    <rect x="294" y="136" width="12" height="180" fill={xray ? "#1E3A5F" : "#E5DFD5"} stroke={xray ? "#60A5FA" : "#0F1115"} strokeWidth="1.5" />
-                    <rect x="504" y="136" width="12" height="180" fill={xray ? "#1E3A5F" : "#E5DFD5"} stroke={xray ? "#60A5FA" : "#0F1115"} strokeWidth="1.5" />
+                    <rect x="124" y="136" width="12" height="180" fill={xray ? "#122B45" : "#EDE7D9"} stroke={xray ? "#60A5FA" : "#0B1F33"} strokeWidth="1.5" />
+                    <rect x="294" y="136" width="12" height="180" fill={xray ? "#122B45" : "#EDE7D9"} stroke={xray ? "#60A5FA" : "#0B1F33"} strokeWidth="1.5" />
+                    <rect x="504" y="136" width="12" height="180" fill={xray ? "#122B45" : "#EDE7D9"} stroke={xray ? "#60A5FA" : "#0B1F33"} strokeWidth="1.5" />
                   </g>
 
                   {/* LAYER 3: Slabs & Walls Rising */}
@@ -180,17 +180,17 @@ export function ScrollBuildHouse() {
                       y="138"
                       width="380"
                       height="178"
-                      fill="#F7F4EF"
-                      stroke="#0F1115"
+                      fill="#F6F3EB"
+                      stroke="#0B1F33"
                       strokeWidth="2"
                     />
                     {/* Cantilevered Architectural Roof Overhang */}
                     <polygon
                       points="96,138 320,82 548,138 525,148 320,98 115,148"
-                      fill="#0F1115"
+                      fill="#0B1F33"
                     />
                     {/* Porch Canopy */}
-                    <rect x="92" y="196" width="40" height="8" fill="#0F1115" />
+                    <rect x="92" y="196" width="40" height="8" fill="#0B1F33" />
                   </g>
 
                   {/* LAYER 4 & X-RAY: Plumbing, Electrical & Structural Steel */}
@@ -199,32 +199,32 @@ export function ScrollBuildHouse() {
                     style={{ opacity: layerVisible(4) ? 1 : 0 }}
                   >
                     {/* Rebar / Structural Steel (highlighted in X-Ray) */}
-                    <g style={{ opacity: xray ? 1 : 0.3 }}>
-                      <line x1="130" y1="140" x2="130" y2="336" stroke="#F97316" strokeWidth="2" strokeDasharray="4 3" />
-                      <line x1="300" y1="140" x2="300" y2="336" stroke="#F97316" strokeWidth="2" strokeDasharray="4 3" />
-                      <line x1="510" y1="140" x2="510" y2="336" stroke="#F97316" strokeWidth="2" strokeDasharray="4 3" />
-                      <line x1="124" y1="144" x2="516" y2="144" stroke="#F97316" strokeWidth="2" strokeDasharray="4 3" />
+                    <g style={{ opacity: xray ? 1 : 0.35 }}>
+                      <line x1="130" y1="140" x2="130" y2="336" stroke="#D4A955" strokeWidth="2" strokeDasharray="4 3" />
+                      <line x1="300" y1="140" x2="300" y2="336" stroke="#D4A955" strokeWidth="2" strokeDasharray="4 3" />
+                      <line x1="510" y1="140" x2="510" y2="336" stroke="#D4A955" strokeWidth="2" strokeDasharray="4 3" />
+                      <line x1="124" y1="144" x2="516" y2="144" stroke="#D4A955" strokeWidth="2" strokeDasharray="4 3" />
                     </g>
 
                     {/* Concealed Plumbing Lines (Blueprint Blue) */}
                     <path
                       d="M 465 340 L 465 210 L 385 210 L 385 265"
                       fill="none"
-                      stroke={xray ? "#38BDF8" : "#1E3A5F"}
+                      stroke={xray ? "#38BDF8" : "#0B1F33"}
                       strokeWidth={xray ? "3" : "2"}
                     />
                     <circle cx="465" cy="210" r="3.5" fill="#38BDF8" />
 
-                    {/* Electrical Conduits & Earthing (Burnt Orange) */}
+                    {/* Electrical Conduits & Earthing (Bronze Gold) */}
                     <path
                       d="M 165 340 L 165 170 L 340 170 L 340 230"
                       fill="none"
-                      stroke="#E8590C"
+                      stroke="#B88A3B"
                       strokeWidth={xray ? "2.5" : "1.75"}
                     />
                     {/* Earthing Pit */}
-                    <line x1="155" y1="352" x2="175" y2="352" stroke="#E8590C" strokeWidth="2" />
-                    <line x1="160" y1="358" x2="170" y2="358" stroke="#E8590C" strokeWidth="2" />
+                    <line x1="155" y1="352" x2="175" y2="352" stroke="#B88A3B" strokeWidth="2" />
+                    <line x1="160" y1="358" x2="170" y2="358" stroke="#B88A3B" strokeWidth="2" />
                   </g>
 
                   {/* LAYER 5: Finishing, Windows & Doors */}
@@ -240,11 +240,11 @@ export function ScrollBuildHouse() {
                       y="214"
                       width="56"
                       height="102"
-                      fill="#1E3A5F"
-                      stroke="#0F1115"
+                      fill="#0B1F33"
+                      stroke="#0B1F33"
                       strokeWidth="2"
                     />
-                    <circle cx="222" cy="268" r="3" fill="#E8590C" />
+                    <circle cx="222" cy="268" r="3" fill="#B88A3B" />
 
                     {/* Wide Architectural Glazing */}
                     <rect
@@ -253,10 +253,10 @@ export function ScrollBuildHouse() {
                       width="115"
                       height="82"
                       fill="#DCE7F3"
-                      stroke="#0F1115"
+                      stroke="#0B1F33"
                       strokeWidth="2"
                     />
-                    <line x1="322" y1="185" x2="322" y2="267" stroke="#0F1115" strokeWidth="1.5" />
+                    <line x1="322" y1="185" x2="322" y2="267" stroke="#0B1F33" strokeWidth="1.5" />
 
                     {/* Side Louver Window */}
                     <rect
@@ -265,11 +265,11 @@ export function ScrollBuildHouse() {
                       width="68"
                       height="82"
                       fill="#DCE7F3"
-                      stroke="#0F1115"
+                      stroke="#0B1F33"
                       strokeWidth="2"
                     />
-                    <line x1="412" y1="212" x2="480" y2="212" stroke="#0F1115" strokeWidth="1" />
-                    <line x1="412" y1="239" x2="480" y2="239" stroke="#0F1115" strokeWidth="1" />
+                    <line x1="412" y1="212" x2="480" y2="212" stroke="#0B1F33" strokeWidth="1" />
+                    <line x1="412" y1="239" x2="480" y2="239" stroke="#0B1F33" strokeWidth="1" />
                   </g>
 
                   {/* LAYER 6: Lights On & Swinging Handover Key Tag */}
@@ -281,8 +281,8 @@ export function ScrollBuildHouse() {
                     <rect x="414" y="187" width="64" height="78" fill="url(#warmGlow)" />
                     {/* Swinging Handover Key Tag */}
                     <g transform="translate(532, 146)">
-                      <line x1="0" y1="0" x2="0" y2="26" stroke="#E8590C" strokeWidth="1.5" />
-                      <rect x="-34" y="26" width="68" height="22" rx="4" fill="#E8590C" />
+                      <line x1="0" y1="0" x2="0" y2="26" stroke="#B88A3B" strokeWidth="1.5" />
+                      <rect x="-34" y="26" width="68" height="22" rx="4" fill="#8C6420" />
                       <text
                         x="0"
                         y="40"
@@ -300,18 +300,18 @@ export function ScrollBuildHouse() {
                   {/* X-RAY CALLOUT LABELS */}
                   {xray && (
                     <g fontFamily="monospace" fontSize="10" fontWeight="600">
-                      <rect x="176" y="150" width="134" height="20" rx="3" fill="#0F1115" stroke="#E8590C" />
-                      <text x="243" y="164" textAnchor="middle" fill="#FF7A33">
+                      <rect x="176" y="150" width="134" height="20" rx="3" fill="#0B1F33" stroke="#B88A3B" />
+                      <text x="243" y="164" textAnchor="middle" fill="#D4A955">
                         EARTHING &amp; CONDUITS
                       </text>
 
-                      <rect x="360" y="184" width="136" height="20" rx="3" fill="#0F1115" stroke="#38BDF8" />
+                      <rect x="360" y="184" width="136" height="20" rx="3" fill="#0B1F33" stroke="#38BDF8" />
                       <text x="428" y="198" textAnchor="middle" fill="#38BDF8">
                         CONCEALED PLUMBING
                       </text>
 
-                      <rect x="52" y="220" width="124" height="20" rx="3" fill="#0F1115" stroke="#F97316" />
-                      <text x="114" y="234" textAnchor="middle" fill="#FDBA74">
+                      <rect x="52" y="220" width="124" height="20" rx="3" fill="#0B1F33" stroke="#D4A955" />
+                      <text x="114" y="234" textAnchor="middle" fill="#D4A955">
                         STRUCTURAL STEEL
                       </text>
                     </g>

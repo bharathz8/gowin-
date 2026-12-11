@@ -48,10 +48,10 @@ export function CustomCursor() {
         </div>
       ) : (
         <svg width="24" height="28" viewBox="0 0 24 28" fill="none">
-          <circle cx="12" cy="8" r="5" stroke="#E8590C" strokeWidth="1.25" />
-          <line x1="12" y1="0" x2="12" y2="16" stroke="#E8590C" strokeWidth="1" />
-          <line x1="4" y1="8" x2="20" y2="8" stroke="#E8590C" strokeWidth="1" />
-          <path d="M12 27L15 20H9L12 27Z" fill="#E8590C" />
+          <circle cx="12" cy="8" r="5" stroke="#B88A3B" strokeWidth="1.25" />
+          <line x1="12" y1="0" x2="12" y2="16" stroke="#B88A3B" strokeWidth="1" />
+          <line x1="4" y1="8" x2="20" y2="8" stroke="#B88A3B" strokeWidth="1" />
+          <path d="M12 27L15 20H9L12 27Z" fill="#B88A3B" />
         </svg>
       )}
     </div>

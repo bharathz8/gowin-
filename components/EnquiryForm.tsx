@@ -90,14 +90,14 @@ export function EnquiryForm({
           >
             <defs>
               <radialGradient id="homeSuccessGlow" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stopColor="#FBBF24" stopOpacity="0.85" />
-                <stop offset="100%" stopColor="#E8590C" stopOpacity="0" />
+                <stop offset="0%" stopColor="#D4A955" stopOpacity="0.85" />
+                <stop offset="100%" stopColor="#B88A3B" stopOpacity="0" />
               </radialGradient>
             </defs>
             <polygon
               points="15,40 50,14 85,40"
               fill="none"
-              stroke="#E8590C"
+              stroke="#B88A3B"
               strokeWidth="2.5"
             />
             <rect
@@ -105,8 +105,8 @@ export function EnquiryForm({
               y="40"
               width="56"
               height="32"
-              fill={isDark ? "#181B22" : "#F7F4EF"}
-              stroke={isDark ? "#F7F4EF" : "#0F1115"}
+              fill={isDark ? "#122B45" : "#F6F3EB"}
+              stroke={isDark ? "#F6F3EB" : "#0B1F33"}
               strokeWidth="2"
             />
             <motion.rect
@@ -118,7 +118,7 @@ export function EnquiryForm({
               animate={{ opacity: 1 }}
               transition={{ duration: 0.6 }}
               fill="url(#homeSuccessGlow)"
-              stroke="#E8590C"
+              stroke="#B88A3B"
               strokeWidth="1.2"
             />
             <motion.rect
@@ -129,7 +129,7 @@ export function EnquiryForm({
               initial={{ opacity: 0.3 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.15 }}
-              fill="#E8590C"
+              fill="#B88A3B"
             />
           </svg>
         </div>

@@ -42,7 +42,7 @@ export default function AreasPage() {
             {areasData.map((area) => (
               <RevealItem key={area.slug}>
                 <GlowCard
-                  glowColor="rgba(232, 89, 12, 0.08)"
+                  glowColor="rgba(184, 138, 59, 0.1)"
                   className="group h-full rounded-2xl border border-cream-border bg-white p-6 shadow-xs transition-all hover:-translate-y-1 hover:shadow-lg"
                 >
                   <Link href={`/areas/${area.slug}`} className="flex h-full flex-col justify-between">

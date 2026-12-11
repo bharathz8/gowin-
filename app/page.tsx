@@ -90,7 +90,7 @@ export default function HomePage() {
                 <CropMarks>
                   <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-charcoal/15 shadow-xl">
                     <Image
-                      src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80"
+                      src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=72"
                       alt="Architectural blueprint review and modern residential construction in Bangalore"
                       fill
                       sizes="(max-width: 1024px) 100vw, 50vw"
@@ -235,7 +235,7 @@ export default function HomePage() {
               return (
                 <RevealItem key={item.title}>
                   <GlowCard
-                    glowColor="rgba(232, 89, 12, 0.08)"
+                    glowColor="rgba(184, 138, 59, 0.1)"
                     className="h-full rounded-2xl border border-charcoal/12 bg-white p-7 shadow-sm"
                   >
                     <div className="flex items-start justify-between">

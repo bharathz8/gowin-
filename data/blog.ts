@@ -31,7 +31,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-01-15",
     readingTime: "6 min read",
     coverImage:
-      "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=72",
     coverAlt: "Architectural cost planning and blueprints for a Bangalore home",
     metaTitle: "Cost of Building a House in Bangalore | 2026 Planning Guide",
     metaDescription:
@@ -75,7 +75,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-01-28",
     readingTime: "5 min read",
     coverImage:
-      "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=72",
     coverAlt: "Turnkey construction site supervision in Bangalore",
     metaTitle: "Turnkey vs Contractor-Based Construction in Bangalore",
     metaDescription:
@@ -118,7 +118,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-02-05",
     readingTime: "6 min read",
     coverImage:
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=72",
     coverAlt: "Urban architecture and compliant building development in Bangalore",
     metaTitle: "Approvals Needed for Home Construction in Bangalore",
     metaDescription:

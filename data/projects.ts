@@ -46,21 +46,21 @@ export const projectsData: ProjectItem[] = [
       "BWP marine-ply modular kitchen & custom wardrobes",
     ],
     coverImage:
-      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=72",
     coverAlt: "Indiranagar Courtyard Residence modern exterior in Bangalore",
     gallery: [
       {
-        src: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1400&q=85",
+        src: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=75",
         alt: "Front architectural elevation with warm lighting",
         caption: "Street facade with cantilevered shading and warm timber accents",
       },
       {
-        src: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+        src: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=75",
         alt: "Open-plan living and dining space with natural light",
         caption: "Living and dining volume opening toward the landscaped court",
       },
       {
-        src: "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1400&q=85",
+        src: "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1200&q=75",
         alt: "Minimalist kitchen and breakfast island",
         caption: "Custom kitchen with quartz island and concealed appliance bay",
       },
@@ -89,16 +89,16 @@ export const projectsData: ProjectItem[] = [
       "EV charging point in covered parking",
     ],
     coverImage:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=72",
     coverAlt: "JP Nagar Contemporary Home exterior architecture",
     gallery: [
       {
-        src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85",
+        src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=75",
         alt: "Contemporary residence facade at dusk",
         caption: "Clean architectural lines tailored for a 30×40 Bangalore plot",
       },
       {
-        src: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
+        src: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=75",
         alt: "Bright living room with recessed lighting",
         caption: "Living lounge with warm oak textures and recessed cove lighting",
       },
@@ -127,16 +127,16 @@ export const projectsData: ProjectItem[] = [
       "Dedicated service shaft for easy tenant fit-outs",
     ],
     coverImage:
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=72",
     coverAlt: "HSR Boutique Commercial Hub glass and concrete facade",
     gallery: [
       {
-        src: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=85",
+        src: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=75",
         alt: "Modern commercial exterior",
         caption: "Architectural glass and dark aluminum louver facade",
       },
       {
-        src: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=85",
+        src: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=75",
         alt: "Modern commercial office interior",
         caption: "Open-plan studio workspace with natural daylighting",
       },
@@ -163,11 +163,11 @@ export const projectsData: ProjectItem[] = [
       "Accessible washrooms and pantry core",
     ],
     coverImage:
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=72",
     coverAlt: "Whitefield Studio and Experience Centre interior",
     gallery: [
       {
-        src: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=85",
+        src: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=75",
         alt: "Minimalist commercial studio space",
         caption: "Collaborative studio zone with acoustic baffles and daylight",
       },
@@ -196,16 +196,16 @@ export const projectsData: ProjectItem[] = [
       "New Italian-finish vitrified flooring & custom joinery",
     ],
     coverImage:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=72",
     coverAlt: "Koramangala Villa Transformation renovated living room",
     gallery: [
       {
-        src: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
+        src: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=75",
         alt: "Renovated living area with warm wood accents",
         caption: "Opened-up living room flooded with garden daylight",
       },
       {
-        src: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=85",
+        src: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=75",
         alt: "Refined bedroom and wardrobe joinery",
         caption: "Custom floor-to-ceiling wardrobes and warm recessed lighting",
       },
@@ -232,11 +232,11 @@ export const projectsData: ProjectItem[] = [
       "Integrated rainwater percolation & grey-water garden reuse",
     ],
     coverImage:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=72",
     coverAlt: "Yelahanka Garden Residence indoor-outdoor living space",
     gallery: [
       {
-        src: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+        src: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=75",
         alt: "Living area opening to garden",
         caption: "Seamless indoor-outdoor transition with sliding glass doors",
       },

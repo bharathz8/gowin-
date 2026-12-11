@@ -17,9 +17,9 @@ export default function OpenGraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          backgroundColor: "#0F1115",
+          backgroundColor: "#0B1F33",
           padding: "72px",
-          color: "#F7F4EF",
+          color: "#F6F3EB",
           fontFamily: "Georgia, serif",
         }}
       >
@@ -34,12 +34,12 @@ export default function OpenGraphImage() {
             style={{
               width: "44px",
               height: "44px",
-              border: "2px solid #E8590C",
+              border: "2px solid #B88A3B",
               borderRadius: "8px",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
-              color: "#E8590C",
+              color: "#D4A955",
               fontSize: "22px",
               fontWeight: 700,
             }}
@@ -51,7 +51,7 @@ export default function OpenGraphImage() {
               fontSize: "22px",
               letterSpacing: "0.2em",
               textTransform: "uppercase",
-              color: "#E8590C",
+              color: "#D4A955",
               fontFamily: "sans-serif",
               fontWeight: 600,
             }}
@@ -74,11 +74,11 @@ export default function OpenGraphImage() {
           <div
             style={{
               fontSize: "26px",
-              color: "#A1A7B3",
+              color: "#B8C4D0",
               fontFamily: "sans-serif",
             }}
           >
-            Architecture • Structural Engineering • Civil • MEP • Interiors
+            Plot In. Keys Out. • Architecture • Civil • MEP • Interiors
           </div>
         </div>
 
@@ -86,15 +86,15 @@ export default function OpenGraphImage() {
           style={{
             display: "flex",
             justifyContent: "space-between",
-            borderTop: "1px solid #262A34",
+            borderTop: "1px solid #1D3B5C",
             paddingTop: "24px",
             fontSize: "20px",
-            color: "#A1A7B3",
+            color: "#B8C4D0",
             fontFamily: "sans-serif",
           }}
         >
           <span>Bengaluru, Karnataka</span>
-          <span style={{ color: "#E8590C" }}>gowinbuildworks.com</span>
+          <span style={{ color: "#D4A955" }}>gowinbuildworks.com</span>
         </div>
       </div>
     ),

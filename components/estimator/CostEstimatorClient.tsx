@@ -76,7 +76,7 @@ export function CostEstimatorClient() {
             step={100}
             value={plotSize}
             onChange={(e) => setPlotSize(Number(e.target.value))}
-            className="mt-3 w-full accent-[#E8590C]"
+            className="mt-3 w-full accent-[#B88A3B]"
           />
           <div className="mt-3 flex flex-wrap gap-2">
             {[
@@ -122,7 +122,7 @@ export function CostEstimatorClient() {
             step={100}
             value={builtUpArea}
             onChange={(e) => setBuiltUpArea(Number(e.target.value))}
-            className="mt-3 w-full accent-[#E8590C]"
+            className="mt-3 w-full accent-[#B88A3B]"
           />
         </div>
 
@@ -189,7 +189,7 @@ export function CostEstimatorClient() {
                     type="checkbox"
                     checked={checked}
                     onChange={() => toggleExtra(extra.id)}
-                    className="mt-1 h-4 w-4 accent-[#E8590C]"
+                    className="mt-1 h-4 w-4 accent-[#B88A3B]"
                   />
                   <div>
                     <p className="text-sm font-semibold text-charcoal">
