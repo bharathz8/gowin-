@@ -8,7 +8,7 @@ import { SheetLabel } from "@/components/drawing/SheetLabel";
 export const metadata: Metadata = {
   title: "Our Turnkey Construction Process",
   description:
-    "Discover Gowin Buildworks' 6-stage turnkey construction process in Bangalore: Consultation, Design & Planning, Approvals & Estimation, Construction, Quality Checks, and Handover.",
+    "Discover Gowin Buildworks' 6-step construction process in Bangalore: Site Visit & Brief, Plan & Scope Lock, Estimate & Schedule, Civil & Behind-the-Wall Work, Finishing & Snag Check, and Key Handover.",
   alternates: {
     canonical: "/process",
   },
@@ -24,10 +24,10 @@ export default function ProcessPage() {
           <Reveal>
             <SheetLabel sheet="A-06" title="EXECUTION ROADMAP" theme="dark" className="mt-6" />
             <h1 className="mt-4 max-w-3xl font-serif text-4xl font-semibold tracking-tight text-cream sm:text-5xl lg:text-6xl">
-              A Transparent, 6-Stage Construction Process
+              A Clear, 6-Step Construction Process
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-cream/75 sm:text-lg">
-              Every project follows a structured engineering roadmap—with locked material brands, milestone-linked billing, and documented quality checks at every stage.
+              Once your approved plans are in hand, every project follows a structured sequence—with written material lists, stage-wise payments, and regular WhatsApp photo updates.
             </p>
           </Reveal>
         </div>

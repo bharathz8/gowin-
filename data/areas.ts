@@ -31,7 +31,7 @@ export const areasData: AreaItem[] = [
       "House construction company in Whitefield, Bangalore. Custom villas, commercial studios, and turnkey residential builds engineered for East Bangalore plots.",
     headline: "Turnkey Home & Studio Construction in Whitefield",
     intro:
-      "Whitefield has evolved from a quiet Anglo-Indian settlement into East Bangalore’s premier residential and technology hub—spanning ITPL, Brookefield, Kadugodi, and Varthur. Building here means balancing contemporary architectural aesthetics with East Bangalore’s specific water quality, traffic logistics, and gated-community design norms.",
+      "We take up construction and renovation projects in Whitefield, East Bangalore's residential and commercial hub. Building here calls for thoughtful planning around hard borewell water, gated-community guidelines, and daytime material logistics.",
     typicalPlots: [
       "Gated villa plots (2,400 to 4,000+ sq. ft.) along ECC Road and Borewell Road",
       "30×40 and 40×60 independent residential sites in Kadugodi and Hope Farm",
@@ -82,7 +82,7 @@ export const areasData: AreaItem[] = [
       "Turnkey home construction on Sarjapur Road, Bangalore. Soil-tested foundations, custom villa builds, and transparent BOQ contracting from Bellandur to Dommasandra.",
     headline: "Engineered Turnkey Homes Along Sarjapur Road",
     intro:
-      "Stretching from Bellandur and Kaikondrahalli through Carmelaram to Dommasandra, Sarjapur Road is one of Bangalore’s fastest-growing family residential corridors. Because the belt sits near interconnected lake chains, rigorous soil investigation and foundation engineering are essential before a single brick is laid.",
+      "We take up construction and renovation projects in Sarjapur Road and its surrounding residential layouts in South-East Bangalore. Because pockets along this belt sit near lake chains, careful foundation planning and monsoon waterproofing are essential.",
     typicalPlots: [
       "40×60 and 50×80 villa plots inside modern residential townships",
       "30×40 residential sites in Kasavanahalli, Haralur, and Hadosiddapura",
@@ -118,9 +118,9 @@ export const areasData: AreaItem[] = [
           "Soil strata vary significantly across Sarjapur Road—especially near former tank beds and lakes. A geotechnical report ensures your structural engineer designs the right footing depth and reinforcement.",
       },
       {
-        question: "Can you coordinate approvals for plots outside core BBMP limits?",
+        question: "Do I need plan approvals before construction starts on Sarjapur Road?",
         answer:
-          "Yes, we assist with documentation and sanction drawings aligned with the applicable local planning authority or panchayat jurisdiction along Sarjapur Road.",
+          "Yes. Plan sanction is arranged by the property owner with the applicable local planning authority before excavation begins. Once you have approved plans in hand, we take it from there.",
       },
     ],
   },
@@ -133,7 +133,7 @@ export const areasData: AreaItem[] = [
       "Turnkey residential and commercial construction in HSR Layout, Bangalore. Built for BDA Sectors 1 to 7 with clean site management and modern architecture.",
     headline: "Residential & Boutique Commercial Builds in HSR Layout",
     intro:
-      "With its numbered BDA Sectors 1 through 7, tree-lined avenues, and thriving startup ecosystem along 27th Main and Outer Ring Road, HSR Layout commands some of Bangalore’s highest land values. Maximizing natural light and functional space on standardized BDA plots requires thoughtful architectural geometry.",
+      "We take up construction and renovation projects in HSR Layout across its residential sectors and commercial corridors. Maximizing natural light and clean site housekeeping on standard urban plots makes a lasting difference in this established neighborhood.",
     typicalPlots: [
       "Standard BDA 30×40, 40×60, and 50×80 residential sites across Sectors 1–7",
       "Corner plots suited for boutique commercial studios and clinics",
@@ -184,7 +184,7 @@ export const areasData: AreaItem[] = [
       "Custom home construction in Yelahanka and North Bangalore. Spacious architectural homes, passive cooling design, and turnkey execution by Gowin Buildworks.",
     headline: "Architectural Turnkey Residences in Yelahanka",
     intro:
-      "Anchored by Yelahanka New Town, Sahakarnagar, and the Airport Road growth corridor, North Bangalore offers wider roads, greener avenues, and generous plot dimensions. Homes here can embrace verandahs, perimeter gardens, and indoor-outdoor living without feeling hemmed in.",
+      "We take up construction and renovation projects in Yelahanka and North Bangalore. With wider roads and generous plot dimensions, homes here benefit from shaded overhangs, summer roof heat-proofing, and rainwater percolation planning.",
     typicalPlots: [
       "40×60 and 50×80 BDA/KHB plots in Yelahanka New Town and Sahakarnagar",
       "Plotted villa developments along Doddaballapur Road and Kogilu",
@@ -235,7 +235,7 @@ export const areasData: AreaItem[] = [
       "Turnkey residential and rental-ready home construction in Electronic City Phase 1 & 2, Bangalore. Transparent pricing and engineered quality.",
     headline: "Turnkey Homes & Commercial Spaces in Electronic City",
     intro:
-      "Across Electronic City Phase 1, Phase 2, Neeladri Road, and Bettadasanapura, homeowners build both self-occupied family residences and high-utility rental properties. Smart structural planning and durable, low-maintenance finishes make all the difference for long-term returns.",
+      "We take up construction and renovation projects in Electronic City and surrounding South Bangalore layouts. Durable finishes, well-sized water storage, and clean electrical distribution make all the difference for both family homes and rental spaces.",
     typicalPlots: [
       "30×40 and 30×50 residential plots around Neeladri Road and Doddatogur",
       "40×60 family home plots in gated layouts near Phase 2",
@@ -286,7 +286,7 @@ export const areasData: AreaItem[] = [
       "Trusted residential construction and home renovation in JP Nagar Phases 1–8, Bangalore. Custom 30×40 & 40×60 homes by Gowin Buildworks.",
     headline: "Custom Homes & Structural Renovations in JP Nagar",
     intro:
-      "Spanning established Phases 1 to 6 and newer Phases 7 and 8 toward Bannerghatta Road and Puttenahalli, JP Nagar blends old-Bangalore canopy charm with vibrant urban convenience. Whether you are rebuilding an ancestral plot or modernizing an existing residence, execution in mature lanes demands precision.",
+      "We take up construction and renovation projects in JP Nagar across South Bangalore. Whether rebuilding on an existing plot or renovating an older residence, work in established residential lanes requires careful material staging and neighbor-friendly site discipline.",
     typicalPlots: [
       "Classic 30×40 and 40×60 BDA plots in Phases 1 through 6",
       "Newer residential sites in JP Nagar 7th and 8th Phase",
@@ -319,7 +319,7 @@ export const areasData: AreaItem[] = [
       {
         question: "Can you evaluate whether our old JP Nagar house should be renovated or rebuilt?",
         answer:
-          "Yes. Our structural engineer conducts an on-site condition assessment of columns, beams, dampness, and MEP lines to help you decide objectively.",
+          "Yes. We conduct an on-site inspection of the existing walls, slab condition, dampness, and plumbing/electrical lines to help you compare renovation versus rebuilding.",
       },
       {
         question: "Do you work in JP Nagar 7th and 8th Phase as well?",
@@ -337,7 +337,7 @@ export const areasData: AreaItem[] = [
       "Turnkey residential and commercial construction in Hebbal, Bangalore. Lake-zone waterproofing, acoustic glazing, and engineered builds.",
     headline: "Precision Construction for Hebbal & Outer Ring Road",
     intro:
-      "Positioned at the intersection of Bellary Road and the Outer Ring Road, Hebbal—including Kempapura, Dasarahalli, and Sanjaynagar—connects central Bangalore to the airport. Properties here benefit from superior connectivity, while proximity to Hebbal Lake and arterial highways calls for specialized waterproofing and acoustic detailing.",
+      "We take up construction and renovation projects in Hebbal and adjoining North Bangalore neighborhoods. Properties in this belt benefit from strong waterproofing around plinths and sumps as well as acoustic window detailing near arterial roads.",
     typicalPlots: [
       "30×40 and 40×60 residential plots in Kempapura and Sanjaynagar",
       "Commercial and mixed-use plots near Hebbal Ring Road",
@@ -388,7 +388,7 @@ export const areasData: AreaItem[] = [
       "Custom home construction on Kanakapura Road, Bangalore. Contour-adapted foundations, eco-conscious architecture, and turnkey delivery.",
     headline: "Contour-Adapted, Serene Homes on Kanakapura Road",
     intro:
-      "From Banashankari 6th Stage and Thalaghattapura to Vajarahalli and Kaggalipura, Kanakapura Road combines Metro Green Line convenience with rocky outcrops, gentle slopes, and lush greenery. Building here rewards architecture that works with natural terrain rather than fighting it.",
+      "We take up construction and renovation projects on Kanakapura Road and South-West Bangalore layouts. Plots along this corridor often feature natural slopes and rocky strata that reward careful site grading, retaining work, and natural ventilation.",
     typicalPlots: [
       "BDA Banashankari 6th Stage 30×40, 40×60, and 50×80 plots",
       "Sloped and corner villa plots in Thalaghattapura and Turahalli belt",
@@ -396,7 +396,7 @@ export const areasData: AreaItem[] = [
     ],
     localConsiderations: [
       {
-        title: "Sloped Terrain & Retaining Wall Engineering",
+        title: "Sloped Terrain & Retaining Wall Execution",
         detail:
           "Undulating plots along Kanakapura Road often require stepped foundations, RCC retaining walls, and smart site grading to turn level differences into split-level gardens.",
       },
@@ -421,7 +421,7 @@ export const areasData: AreaItem[] = [
       {
         question: "Do you build on sloped or rocky plots in Banashankari 6th Stage and Thalaghattapura?",
         answer:
-          "Yes. Our structural engineers design stepped footings and retaining walls tailored to your plot’s exact contour survey and rock profile.",
+          "Yes. Once your approved drawings and contour survey are ready, we execute stepped footings and retaining walls tailored to your plot.",
       },
       {
         question: "Can you incorporate sustainable features like rainwater recharge and solar?",

@@ -27,7 +27,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Gowin BuildWorks | Home Construction & Renovation Bangalore",
+    default: "Gowin Buildworks | Turnkey Home Construction in Bangalore",
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
@@ -40,20 +40,20 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: "Gowin BuildWorks | Home Construction & Renovation Bangalore",
+    title: "Gowin Buildworks | Turnkey Home Construction in Bangalore",
     description: siteConfig.description,
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Gowin BuildWorks — Home Construction & Renovation Company in Bangalore",
+        alt: "Gowin Buildworks — Home Construction & Renovation Company in Bangalore",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gowin BuildWorks | Home Construction & Renovation Bangalore",
+    title: "Gowin Buildworks | Turnkey Home Construction in Bangalore",
     description: siteConfig.description,
     images: ["/opengraph-image"],
   },
@@ -73,16 +73,31 @@ const organizationSchema = {
       description: siteConfig.description,
     },
     {
-      "@type": "HomeAndConstructionBusiness",
+      "@type": "GeneralContractor",
       "@id": `${siteConfig.url}/#business`,
       name: siteConfig.name,
       description: siteConfig.description,
       url: siteConfig.url,
       image: `${siteConfig.url}/images/hero-poster.webp`,
-      areaServed: {
-        "@type": "City",
-        name: "Bengaluru",
+      telephone: siteConfig.phone,
+      email: siteConfig.email,
+      // streetAddress, postalCode, and openingHoursSpecification omitted until confirmed by owner
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: siteConfig.address.city,
+        addressRegion: siteConfig.address.state,
+        addressCountry: siteConfig.address.country,
       },
+      areaServed: [
+        {
+          "@type": "City",
+          name: "Bangalore",
+        },
+        {
+          "@type": "Place",
+          name: "Jayanagar, Bangalore",
+        },
+      ],
     },
   ],
 };

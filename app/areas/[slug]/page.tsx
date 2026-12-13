@@ -1,11 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import { notFound } from "next/navigation";
 import { ArrowUpRight, CheckCircle2, MapPin } from "lucide-react";
 import { areasData, getAreaBySlug } from "@/data/areas";
 import { servicesData } from "@/data/services";
-import { getProjectBySlug } from "@/data/projects";
 import { siteConfig } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
@@ -56,7 +54,6 @@ export default async function AreaDetailPage({
   const relevantServices = servicesData.filter((s) =>
     area.recommendedServiceSlugs.includes(s.slug)
   );
-  const featuredProject = getProjectBySlug(area.featuredProjectSlug);
 
   const faqSchema = {
     "@context": "https://schema.org",
@@ -156,79 +153,40 @@ export default async function AreaDetailPage({
         </div>
       </section>
 
-      {/* Recommended Services & Featured Project */}
+      {/* Recommended Services */}
       <section className="bg-charcoal py-16 text-cream sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-7">
-              <Reveal>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-                  Recommended Services
-                </p>
-                <h2 className="mt-2 font-serif text-3xl font-semibold text-cream">
-                  Services Available in {area.name}
-                </h2>
-                <div className="mt-6 grid gap-4 sm:grid-cols-2">
-                  {relevantServices.map((service) => (
-                    <Link
-                      key={service.slug}
-                      href={`/services/${service.slug}`}
-                      className="group rounded-xl border border-white/10 bg-charcoal-light p-5 transition-colors hover:border-accent"
-                    >
-                      <h3 className="font-serif text-xl font-semibold text-cream group-hover:text-accent">
-                        {service.shortTitle}
-                      </h3>
-                      <p className="mt-2 text-xs leading-relaxed text-cream/70">
-                        {service.summary}
-                      </p>
-                      <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-accent">
-                        Explore Scope
-                        <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                      </span>
-                    </Link>
-                  ))}
-                </div>
-              </Reveal>
-            </div>
-
-            {featuredProject && (
-              <div className="lg:col-span-5">
-                <Reveal delay={0.1}>
-                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-                    Featured Project
+          <Reveal>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent-bright">
+              Services
+            </p>
+            <h2 className="mt-2 font-serif text-3xl font-semibold text-cream">
+              Construction &amp; Renovation Services in {area.name}
+            </h2>
+            <p className="mt-3 max-w-2xl text-sm text-cream/75">
+              We take up construction and renovation projects in {area.name} and across Bangalore once your approved plans are in hand.
+            </p>
+            <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {relevantServices.map((service) => (
+                <Link
+                  key={service.slug}
+                  href={`/services/${service.slug}`}
+                  className="group rounded-xl border border-white/10 bg-charcoal-light p-6 transition-colors hover:border-accent"
+                >
+                  <h3 className="font-serif text-xl font-semibold text-cream group-hover:text-accent-bright">
+                    {service.shortTitle}
+                  </h3>
+                  <p className="mt-2 text-xs leading-relaxed text-cream/70">
+                    {service.summary}
                   </p>
-                  <h2 className="mt-2 font-serif text-2xl font-semibold text-cream">
-                    Nearby Portfolio Work
-                  </h2>
-                  <Link
-                    href={`/projects/${featuredProject.slug}`}
-                    className="group mt-6 block overflow-hidden rounded-2xl border border-white/10 bg-charcoal-light"
-                  >
-                    <div className="relative aspect-[16/10] overflow-hidden">
-                      <Image
-                        src={featuredProject.coverImage}
-                        alt={featuredProject.coverAlt}
-                        fill
-                        sizes="(max-width: 1024px) 100vw, 40vw"
-                        className="object-cover transition-transform duration-500 group-hover:scale-105"
-                      />
-                    </div>
-                    <div className="p-5">
-                      <p className="text-xs font-semibold uppercase tracking-wider text-accent">
-                        {featuredProject.category} • {featuredProject.location}
-                      </p>
-                      <h3 className="mt-1.5 font-serif text-xl font-semibold text-cream group-hover:text-accent">
-                        {featuredProject.title}
-                      </h3>
-                      <p className="mt-2 text-xs text-cream/70">
-                        {featuredProject.summary}
-                      </p>
-                    </div>
-                  </Link>
-                </Reveal>
-              </div>
-            )}
-          </div>
+                  <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-accent-bright">
+                    Explore Scope
+                    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </Reveal>
         </div>
       </section>
 

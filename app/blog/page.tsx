@@ -30,7 +30,7 @@ export default function BlogPage() {
               Construction Insights for Bangalore Plot Owners
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-cream/75 sm:text-lg">
-              Clear, engineering-backed guides on budgeting, approvals, material selection, and turnkey execution in Bengaluru.
+              Clear, practical guides on budgeting, approvals, material selection, and turnkey execution in Bengaluru.
             </p>
           </Reveal>
         </div>

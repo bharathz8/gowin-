@@ -1,30 +1,35 @@
 export const siteConfig = {
-  name: "Gowin BuildWorks",
-  tagline: "Building Homes. Delivering Trust.",
+  name: "Gowin Buildworks",
+  tagline: "Plot in. Keys out.",
   description:
-    "Build or renovate your property with Gowin BuildWorks. 20+ years of experience in home construction, turnkey projects and renovations across Bangalore.",
+    "Plot in. Keys out. Turnkey home construction in Bangalore, backed by 25 years of building experience. New homes, renovations, plumbing and electrical.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://gowin-buildworks.vercel.app",
   gaId: process.env.NEXT_PUBLIC_GA_ID || "",
   gscVerification: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "",
 
-  // Contact Details (Replace with actual business details)
-  phone: "+91 98450 00000",
-  phoneHref: "tel:+919845000000",
-  whatsappNumber: "919845000000",
-  whatsappMessage:
-    "Hello Gowin Buildworks, I would like to discuss a construction project in Bangalore.",
-  email: "hello@gowinbuildworks.com",
-  workingHours: "Mon – Sat: 9:30 AM – 6:30 PM IST",
+  // PENDING OWNER CONFIRMATION — keep false until real owner note, client quotes, and verified metrics are supplied
+  showFounderNote: false,
+  showTestimonials: false,
+  showStats: false,
+
+  // Confirmed Contact Details
+  phone: "+91 99458 90021",
+  phoneHref: "tel:+919945890021",
+  whatsappNumber: "919945890021",
+  whatsappMessage: "Hi Gowin Buildworks, I'd like to discuss a project.",
+  // PENDING OWNER CONFIRMATION of spelling
+  email: "contact@gowinbuildworkers.com",
+  // PENDING days of the week
+  workingHours: "9:00 AM – 7:00 PM",
   address: {
-    line1: "No. 42, 100 Feet Road, Indiranagar",
-    line2: "Bengaluru, Karnataka 560038",
-    city: "Bengaluru",
+    // PENDING full street address and PIN code
+    display: "Jayanagar, Bangalore",
+    neighborhood: "Jayanagar",
+    city: "Bangalore",
     state: "Karnataka",
-    postalCode: "560038",
     country: "IN",
-    // Google Maps embed URL placeholder (Indiranagar, Bangalore)
     mapEmbedUrl:
-      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.001696423075!2d77.6387!3d12.9716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670c9b44e6d%3A0xf8dfc3e8517e4fe0!2sBengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31108.45!2d77.5838!3d12.9250!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae15986765d7d9%3A0xbba2fea7014e5087!2sJayanagar%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
   },
 
   // Social Links (Replace with actual profiles)
@@ -50,13 +55,15 @@ export const siteConfig = {
     { label: "Contact", href: "/contact" },
   ],
 
-  // Editable Placeholder Stats (Replace with verified company metrics)
+  // PENDING OWNER CONFIRMATION — only rendered when showStats is true
   stats: [
-    { value: 120, suffix: "+", label: "Projects Delivered (Placeholder)" },
-    { value: 4.8, suffix: " Lakh", label: "Sq. Ft. Built (Placeholder)", decimals: 1 },
-    { value: 98, suffix: "%", label: "On-Schedule Handovers (Placeholder)" },
-    { value: 12, suffix: "+ Yrs", label: "Engineering Experience (Placeholder)" },
-  ],
+    { value: 25, suffix: " Yrs", label: "Hands-On Building Experience" },
+  ] as ReadonlyArray<{
+    value: number;
+    suffix: string;
+    label: string;
+    decimals?: number;
+  }>,
 
   // Copyright Year
   copyrightYear: 2026,

@@ -153,9 +153,7 @@ export function Footer() {
               <ul className="mt-4 space-y-3 text-sm text-cream/80">
                 <li className="flex items-start gap-3">
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent-bright" aria-hidden="true" />
-                  <span>
-                    {siteConfig.address.line1}, {siteConfig.address.line2}
-                  </span>
+                  <span>{siteConfig.address.display}</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <Phone className="h-4 w-4 shrink-0 text-accent-bright" aria-hidden="true" />

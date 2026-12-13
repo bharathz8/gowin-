@@ -32,7 +32,7 @@ export async function POST(request: Request) {
     //       "Content-Type": "application/json",
     //     },
     //     body: JSON.stringify({
-    //       from: "Gowin Buildworks <noreply@gowinbuildworks.com>",
+    //       from: "Gowin Buildworks <contact@gowinbuildworkers.com>",
     //       to: [process.env.ENQUIRY_TO_EMAIL],
     //       subject: `New Enquiry: ${enquiry.projectType} in ${enquiry.plotLocation}`,
     //       text: JSON.stringify(enquiry, null, 2),

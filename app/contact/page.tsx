@@ -20,9 +20,9 @@ const GoogleMapEmbed = dynamic(
 );
 
 export const metadata: Metadata = {
-  title: "Contact Gowin Buildworks | Free Construction Quote in Bangalore",
+  title: "Contact Gowin Buildworks | Request a Project Estimate",
   description:
-    "Contact Gowin Buildworks for a free turnkey construction consultation or quote in Bangalore. Call, WhatsApp, or visit our Indiranagar office.",
+    "Contact Gowin Buildworks to request a project estimate for home construction or renovation in Bangalore. Call, WhatsApp, or share your plot details.",
   alternates: {
     canonical: "/contact",
   },
@@ -41,7 +41,7 @@ export default function ContactPage() {
               Plot in. Keys out. Let’s talk.
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-cream/75 sm:text-lg">
-              Share your plot location, approximate dimensions, and goals. Our engineering team will schedule an on-site visit and prepare a transparent BOQ estimate.
+              Share your plot location, approximate dimensions, and goals. We will schedule a site visit and prepare an itemised estimate with a written material list.
             </p>
           </Reveal>
         </div>
@@ -60,11 +60,9 @@ export default function ContactPage() {
                   <li className="flex items-start gap-3.5">
                     <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-accent" aria-hidden="true" />
                     <div>
-                      <p className="font-semibold text-charcoal">Office Address</p>
+                      <p className="font-semibold text-charcoal">Location</p>
                       <p className="mt-0.5 text-muted-dark">
-                        {siteConfig.address.line1}
-                        <br />
-                        {siteConfig.address.line2}
+                        {siteConfig.address.display}
                       </p>
                     </div>
                   </li>
@@ -104,12 +102,19 @@ export default function ContactPage() {
                   </li>
                 </ul>
 
-                <div className="mt-7 border-t border-cream-border pt-6">
+                <div className="mt-7 grid gap-3 border-t border-cream-border pt-6 sm:grid-cols-2">
+                  <a
+                    href={siteConfig.phoneHref}
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-charcoal bg-charcoal px-4 py-3 text-sm font-semibold text-cream transition-colors hover:bg-accent-cta hover:border-accent-cta"
+                  >
+                    <Phone className="h-4 w-4" aria-hidden="true" />
+                    Tap to Call
+                  </a>
                   <a
                     href={getWhatsAppUrl()}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#25D366] px-5 py-3 text-sm font-semibold text-charcoal transition-colors hover:bg-[#20BD5A]"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#25D366] px-4 py-3 text-sm font-semibold text-charcoal transition-colors hover:bg-[#20BD5A]"
                   >
                     <MessageCircle className="h-4 w-4 fill-current" aria-hidden="true" />
                     Chat on WhatsApp

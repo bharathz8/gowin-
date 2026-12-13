@@ -31,7 +31,7 @@ export default function ServicesPage() {
               Construction &amp; Contracting Services in Bangalore
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-cream/75 sm:text-lg">
-              Whether you are building an independent family home from scratch, developing a commercial property, or upgrading an existing residence, Gowin Buildworks delivers integrated engineering and craftsmanship.
+              Whether you are building a new home once your plans are approved, developing a commercial property, or renovating an existing space, Gowin Buildworks delivers coordinated construction and finishing across Bangalore.
             </p>
           </Reveal>
         </div>

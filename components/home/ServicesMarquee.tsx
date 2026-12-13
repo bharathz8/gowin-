@@ -1,8 +1,7 @@
 import Link from "next/link";
 
 const items = [
-  { label: "TURNKEY HOME CONSTRUCTION", href: "/services/residential-construction" },
-  { label: "HOME CONSTRUCTION", href: "/services/residential-construction" },
+  { label: "TURNKEY & NEW HOME CONSTRUCTION", href: "/services/residential-construction" },
   { label: "HOME RENOVATION", href: "/services/renovation-remodeling" },
   { label: "COMMERCIAL CONSTRUCTION", href: "/services/commercial-construction" },
   { label: "WATERPROOFING", href: "/services/renovation-remodeling" },

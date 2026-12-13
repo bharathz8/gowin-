@@ -8,6 +8,10 @@ import { homeTestimonials } from "@/data/home";
 export function TestimonialsSlider() {
   const [index, setIndex] = useState(0);
 
+  if (homeTestimonials.length === 0) {
+    return null;
+  }
+
   const prev = () =>
     setIndex((curr) => (curr - 1 + homeTestimonials.length) % homeTestimonials.length);
   const next = () =>

@@ -13,8 +13,8 @@ interface CtaBannerProps {
 
 export function CtaBanner({
   title = "Planning to build or renovate in Bangalore?",
-  subtitle = "Speak with our engineering team for a transparent, itemized turnkey estimate tailored to your plot and architectural goals.",
-  ctaText = "Get a Free Quote",
+  subtitle = "Share your plot details and requirements for an itemised turnkey estimate and written material list.",
+  ctaText = "Get a Project Estimate",
   ctaHref = "/contact",
 }: CtaBannerProps) {
   return (

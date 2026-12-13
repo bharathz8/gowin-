@@ -62,11 +62,8 @@ export function KeyTurnHandover({
               >
                 {/* Swinging Door Leaf */}
                 <motion.div
-                  animate={
-                    phase === "turning"
-                      ? { rotateY: -35, transformOrigin: "left center" }
-                      : { rotateY: 0, transformOrigin: "left center" }
-                  }
+                  style={{ transformOrigin: "left center" }}
+                  animate={{ rotateY: phase === "turning" ? -35 : 0 }}
                   transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
                   className={`relative flex h-full w-full flex-col items-center justify-center rounded-t-lg border ${
                     isDark
@@ -101,7 +98,7 @@ export function KeyTurnHandover({
             </div>
 
             <p className="mt-5 font-mono text-[11px] uppercase tracking-[0.22em] text-accent-bright">
-              Gowin BuildWorks • Bangalore
+              Gowin Buildworks • Bangalore
             </p>
             <h3 className="mt-2 font-serif text-2xl font-semibold">
               Request a Project Estimate

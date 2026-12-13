@@ -140,7 +140,7 @@ export function EnquiryForm({
           Welcome home.
         </h3>
         <p className={`mt-2 text-sm ${isDark ? "text-cream/75" : "text-muted-dark"}`}>
-          Our engineering team has your project brief and will reach out within one business day to schedule your Bangalore site visit.
+          Our team has your project brief and will reach out within one business day to schedule your Bangalore site visit.
         </p>
         <button
           type="button"
@@ -285,7 +285,7 @@ export function EnquiryForm({
           </>
         ) : (
           <>
-            Request Free Consultation
+            Request a Project Estimate
             <Send className="h-4 w-4" aria-hidden="true" />
           </>
         )}

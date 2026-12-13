@@ -33,66 +33,66 @@ export const servicesData: ServiceItem[] = [
     shortTitle: "Residential Construction",
     tagline: "Custom independent homes engineered for Bangalore's climate and urban plots.",
     summary:
-      "End-to-end turnkey home construction from architectural concept and BBMP/BDA approvals to structural execution and final handover.",
+      "Turnkey home construction in Bangalore once your approved plans are in hand—civil structure, plumbing, electrical, waterproofing, painting, and finishing.",
     heroDescription:
-      "We design and build bespoke independent homes across Bangalore with fixed-milestone schedules, IS-code structural standards, and complete cost transparency.",
+      "We build independent homes across Bangalore with itemised estimates, written material brand lists, stage-wise payments, and regular WhatsApp photo updates.",
     metaTitle: "Residential Construction in Bangalore | Turnkey Home Builders",
     metaDescription:
-      "Trusted residential construction in Bangalore. Gowin Buildworks delivers custom turnkey homes with transparent BOQ pricing, dedicated site engineers, and on-time handover.",
+      "Trusted residential construction in Bangalore. Gowin Buildworks delivers custom turnkey homes with itemised estimates, stage-wise payments, and regular WhatsApp updates.",
     image:
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=72",
     imageAlt: "Modern independent residential home constructed in Bangalore",
     whatsIncluded: [
-      "Architectural floor plans, 3D elevation renders, and structural engineering drawings",
-      "Soil testing, foundation design, and RCC framed structure using branded steel and cement",
-      "Complete masonry, plastering, waterproofing, and thermal-comfort detailing",
+      "Detailed scope walkthrough against your approved drawings before site work begins",
+      "Foundation and RCC framed structure with material brands agreed in writing before work starts",
+      "Complete masonry, plastering, waterproofing, and roof & terrace heat-proofing",
       "Concealed plumbing, electrical, rainwater harvesting, and sump/overhead tank works",
       "Flooring, door-window joinery, kitchen cabinetry, painting, and external compound works",
-      "Weekly progress reports, material batch verification, and dedicated site engineer oversight",
+      "Regular photo and progress updates on WhatsApp at every construction stage",
     ],
     processSteps: [
       {
-        title: "Plot Assessment & Brief",
+        title: "Site Visit & Brief",
         description:
-          "Site visit, setback analysis, soil bearing check, and family lifestyle requirements mapping.",
+          "We visit your Bangalore plot, review site access, and understand what you want to build.",
       },
       {
-        title: "Architecture & Structural Design",
+        title: "Plan & Scope Lock",
         description:
-          "Vastu-compliant layouts, natural ventilation planning, and seismic-compliant structural drawings.",
+          "We go through your drawings with you and list every material and specification in writing.",
       },
       {
-        title: "BOQ & Plan Sanction",
+        title: "Estimate & Schedule",
         description:
-          "Itemized bill of quantities with brand specifications and municipal plan approval coordination.",
+          "You get an itemised estimate and stage-by-stage schedule. Work begins once approved plans are in hand.",
       },
       {
-        title: "Turnkey Execution & Handover",
+        title: "Execution & Key Handover",
         description:
-          "Stage-wise construction, multi-point quality checklists, and deep-cleaned key handover.",
+          "Stage-wise construction with WhatsApp photo updates, room-by-room snag check, and key handover.",
       },
     ],
     benefits: [
-      "Single-point accountability from excavation to handover",
-      "Itemized material specifications locked before site work begins",
-      "Dedicated civil engineer stationed for quality and curing discipline",
-      "Post-handover defect-liability support for peace of mind",
+      "One team taking responsibility from excavation to key handover",
+      "Itemised estimate and material brands agreed in writing before work starts",
+      "Stage-wise payments linked to completed site progress",
+      "Regular WhatsApp photo updates without having to chase for news",
     ],
     faqs: [
       {
         question: "What does turnkey residential construction include?",
         answer:
-          "Turnkey construction covers architectural design, structural engineering, material procurement, civil construction, plumbing, electrical, waterproofing, flooring, painting, and final finishing under one unified contract.",
+          "We take responsibility for the full build once your plans are approved: civil work, plumbing, electrical, waterproofing, painting and finishing, so you deal with one team instead of five contractors.",
       },
       {
-        question: "How do you ensure material quality on site?",
+        question: "How do I know material quality won't be compromised?",
         answer:
-          "Every package specifies exact brands for cement, reinforcement steel, blocks, pipes, and wiring upfront. Our site engineers verify batch challans, conduct cube tests for concrete, and share photographic logs with you.",
+          "Material brands and specifications are agreed in writing before work starts, and we share regular photo updates on WhatsApp throughout construction.",
       },
       {
-        question: "Can we customize the floor plan and facade?",
+        question: "Do you handle BBMP or BDA plan approvals?",
         answer:
-          "Yes. Every Gowin Buildworks home is designed around your plot dimensions, sunlight orientation, and family needs rather than a rigid template.",
+          "No, plan sanction is arranged by the owner. Once you have approved plans in hand, we take it from there.",
       },
     ],
     relatedProjectSlugs: ["indiranagar-courtyard-residence", "jp-nagar-contemporary-home"],
@@ -170,7 +170,7 @@ export const servicesData: ServiceItem[] = [
     summary:
       "Structural strengthening, layout reconfiguration, waterproofing, and complete aesthetic upgrades for existing Bangalore homes.",
     heroDescription:
-      "Whether opening up cramped rooms, upgrading decades-old plumbing and wiring, or modernizing facades, we execute clean, well-managed renovations.",
+      "Whether opening up cramped rooms, upgrading older plumbing and wiring, waterproofing leaking terraces, or modernizing facades, we execute clean, well-managed renovations.",
     metaTitle: "Home Renovation & Remodeling in Bangalore",
     metaDescription:
       "Complete home renovation in Bangalore. Structural remodeling, kitchen and bathroom upgrades, waterproofing, and facade makeovers by Gowin Buildworks.",
@@ -178,46 +178,46 @@ export const servicesData: ServiceItem[] = [
       "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=72",
     imageAlt: "Renovated modern living room interior in Bangalore",
     whatsIncluded: [
-      "Structural condition audit before any wall demolition or opening modification",
-      "Controlled dismantling, debris management, and structural steel/RCC retrofitting",
-      "Complete replacement of corroded GI/old pipes with CPVC/UPVC pressure-tested lines",
+      "Thorough site inspection before any wall modification or opening work",
+      "Controlled dismantling, debris management, and structural beam/RCC retrofitting",
+      "Replacement of corroded old pipes with concealed hot and cold water lines",
       "Full electrical rewiring with MCB/RCCB safety protection and modular switches",
-      "Terrace and bathroom chemical waterproofing with ponding tests",
+      "Terrace, roof, and bathroom waterproofing plus roof & terrace heat-proofing",
       "New flooring, modular kitchen remodeling, wardrobe upgrades, and exterior repainting",
     ],
     processSteps: [
       {
-        title: "Site Audit & Structural Check",
+        title: "Site Inspection & Brief",
         description:
           "Inspecting load-bearing walls, dampness sources, and existing utility lines.",
       },
       {
-        title: "Re-design & Scope Lock",
+        title: "Scope & Material Lock",
         description:
-          "3D visualization of the renewed layout and an itemized renovation estimate.",
+          "Listing the exact renovation scope, material brands, and itemised estimate in writing.",
       },
       {
         title: "Protected Execution",
         description:
-          "Dust-controlled dismantling, structural work, and fresh MEP installation.",
+          "Dust-controlled dismantling, structural work, waterproofing, and fresh plumbing/electrical.",
       },
       {
-        title: "Finishing & Deep Clean",
+        title: "Finishing & Snag Check",
         description:
-          "Tiling, carpentry, lighting, painting, and thorough post-renovation cleanup.",
+          "Tiling, carpentry, lighting, painting, and room-by-room final check.",
       },
     ],
     benefits: [
-      "Safe structural modifications overseen by civil engineers",
-      "Permanent fixes for seepage, dampness, and voltage fluctuations",
-      "Minimal disruption to neighboring residences in dense Bangalore layouts",
-      "Dramatic improvement in natural light, storage, and property value",
+      "Careful structural modifications planned around your existing framing",
+      "Practical fixes for terrace seepage, dampness, and summer roof heat",
+      "Clean site housekeeping in occupied Bangalore neighborhoods",
+      "Regular WhatsApp photo updates throughout the renovation",
     ],
     faqs: [
       {
         question: "Can we remove internal walls during a renovation?",
         answer:
-          "Only after our structural engineer inspects the framing. Where load-bearing members exist, we design proper steel or RCC beam transfers before any opening is made.",
+          "Only after inspecting the existing framing on site. Where load-bearing members exist, proper beam transfers are planned before any opening is made.",
       },
       {
         question: "How long does a full home renovation take?",
@@ -235,7 +235,7 @@ export const servicesData: ServiceItem[] = [
     summary:
       "Engineered residential and commercial plumbing installations, hydro-pneumatic systems, solar/heat-pump piping, and rainwater harvesting.",
     heroDescription:
-      "Hidden pipe leaks cause the most expensive long-term building damage. Our plumbing teams execute pressure-tested concealed lines built for decades of trouble-free use.",
+      "Hidden pipe leaks cause the most expensive long-term building damage. Our plumbing team installs clean, concealed water and drainage lines built for years of trouble-free use.",
     metaTitle: "Plumbing Contractors in Bangalore | Residential & Commercial",
     metaDescription:
       "Reliable plumbing contractors in Bangalore for new builds and renovations. CPVC/UPVC piping, hydro-pneumatic pumps, rainwater harvesting, and sanitaryware fitting.",
@@ -361,11 +361,11 @@ export const servicesData: ServiceItem[] = [
     slug: "interior-finishing",
     title: "Interior & Architectural Finishing in Bangalore",
     shortTitle: "Interior & Finishing",
-    tagline: "Warm, tactile interiors crafted to complement the architecture of your space.",
+    tagline: "Warm, durable interiors and painting finished to match your home.",
     summary:
-      "Bespoke modular kitchens, wardrobes, false ceilings, stone cladding, custom joinery, and architectural lighting.",
+      "Interior and exterior painting, modular kitchens, wardrobes, false ceilings, stone cladding, custom joinery, and lighting.",
     heroDescription:
-      "Great architecture deserves equally thoughtful interiors. Our finishing team delivers seamless carpentry, stone work, and lighting that feel cohesive from day one.",
+      "From crisp interior and exterior painting to custom carpentry and stone work, our finishing team delivers cohesive spaces with material brands agreed in writing.",
     metaTitle: "Interior & Finishing Services in Bangalore | Gowin Buildworks",
     metaDescription:
       "Turnkey interior and architectural finishing in Bangalore. Custom kitchens, wardrobes, stone flooring, false ceilings, and lighting integrated with construction.",

@@ -47,7 +47,7 @@ export function HeroSection() {
       {/* Poster Image Fallback (priority for fast LCP) */}
       <Image
         src={siteConfig.heroPosterUrl}
-        alt="Residential home construction project in Bangalore by Gowin BuildWorks"
+        alt="Residential home construction project in Bangalore by Gowin Buildworks"
         fill
         priority
         sizes="100vw"
@@ -125,7 +125,7 @@ export function HeroSection() {
         aria-hidden="true"
         className="pointer-events-none absolute right-6 top-24 hidden font-mono text-[10px] uppercase tracking-[0.24em] text-cream/55 lg:block"
       >
-        20+ YEARS • BENGALURU
+        25 YEARS • BENGALURU
       </div>
 
       {/* Hero Content */}
@@ -151,7 +151,7 @@ export function HeroSection() {
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-cream/85 sm:text-lg">
-            From building your new home to transforming an existing space, Gowin BuildWorks handles construction and renovation work across Bangalore with 20+ years of construction experience, transparent communication and regular project updates.
+            Led by a contractor with 25 years of hands-on experience building and renovating homes and properties across Bangalore. Itemised estimates, written material lists, stage-wise payments and regular WhatsApp updates.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-4">
@@ -164,7 +164,7 @@ export function HeroSection() {
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </Link>
             <Link
-              href="#recent-work"
+              href="/projects"
               className="inline-flex items-center gap-2 rounded-lg border border-white/25 bg-white/5 px-7 py-4 text-sm font-semibold text-cream backdrop-blur-sm transition-colors hover:border-accent-bright hover:text-accent-bright"
             >
               View Our Work

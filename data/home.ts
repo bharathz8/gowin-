@@ -1,72 +1,65 @@
 export const homeTrustItems = [
-  "20+ Years of Construction Experience",
-  "Serving Bangalore",
-  "Home Construction & Renovation",
-  "Transparent Communication",
-  "Regular Project Updates",
+  "25 Years of Hands-On Experience",
+  "Serving All of Bangalore",
+  "Neat Finishing. Sound Quality.",
+  "Stage-Wise Payments",
+  "Regular WhatsApp Updates",
 ] as const;
 
 export const homeServicesCards = [
   {
-    title: "Turnkey Home Construction",
+    title: "Turnkey & New Home Construction",
     description:
-      "End-to-end construction support for building your new home in Bangalore, with coordinated execution from planning through completion.",
+      "Plot in. Keys out. Once your plans are approved, we take responsibility for the full build—civil work, plumbing, electrical, waterproofing, painting and finishing. Material brands are agreed in writing before work starts.",
     cta: "Explore Home Construction",
-    href: "/services/residential-construction",
-  },
-  {
-    title: "Home Construction",
-    description:
-      "Build your new home with a focus on quality workmanship, transparent communication and regular project updates.",
-    cta: "Build Your Home",
     href: "/services/residential-construction",
   },
   {
     title: "Home Renovation",
     description:
-      "Transform your existing home with renovation, repair and improvement works tailored to your property and requirements.",
+      "Thoughtful renovation, structural repair and finishing works for existing homes across Bangalore, executed cleanly around your property.",
     cta: "Explore Renovation",
     href: "/services/renovation-remodeling",
   },
   {
     title: "Commercial Construction",
     description:
-      "Construction solutions for commercial properties and business spaces across Bangalore.",
+      "Practical, durable construction for offices, retail spaces, clinics and commercial properties across Bangalore.",
     cta: "Explore Commercial Construction",
     href: "/services/commercial-construction",
   },
   {
     title: "Waterproofing",
     description:
-      "Protect your property from leaks, seepage and moisture with professional waterproofing solutions.",
+      "Thorough terrace, roof, bathroom and sump waterproofing to protect your property from monsoon leaks and dampness.",
     cta: "Explore Waterproofing",
     href: "/services/renovation-remodeling",
   },
   {
     title: "Roof & Terrace Heat-Proofing",
     description:
-      "Reduce roof heat and improve indoor comfort with practical heat-proofing solutions for roofs and terraces.",
+      "Practical roof and terrace heat-proofing to reduce indoor heat buildup and improve everyday comfort.",
     cta: "Explore Heat-Proofing",
     href: "/services/renovation-remodeling",
   },
   {
     title: "Painting",
     description:
-      "Interior and exterior painting solutions to refresh, protect and improve the appearance of your property.",
+      "Interior and exterior painting carried out with proper surface preparation, primer and weather-resistant coats.",
     cta: "Explore Painting",
     href: "/services/interior-finishing",
   },
   {
     title: "Plumbing",
     description:
-      "Plumbing installation, repairs and upgrades for residential and commercial properties.",
+      "Concealed water lines, drainage routing and fixture installation executed cleanly for residential and commercial properties.",
     cta: "Explore Plumbing",
     href: "/services/plumbing-services",
   },
   {
     title: "Electrical",
     description:
-      "Electrical installation, repairs and upgrades for construction and renovation projects.",
+      "Safe electrical wiring, earthing, distribution boards and upgrades for new builds and renovation projects.",
     cta: "Explore Electrical",
     href: "/services/electrical-services",
   },
@@ -74,106 +67,122 @@ export const homeServicesCards = [
 
 export const homeDifferentiators = [
   {
-    title: "Transparent Communication",
+    title: "No Surprise Bills",
     description:
-      "Clear communication throughout your project so you stay informed about progress and important decisions.",
-    icon: "MessageSquareText",
+      "Itemised estimate and material list in writing before work begins.",
+    icon: "FileText",
   },
   {
-    title: "Quality-Focused Work",
+    title: "We Build What's Behind the Walls Too",
     description:
-      "We focus on practical execution and workmanship that delivers lasting value.",
+      "Pipes, conduits, waterproofing and steel get the same care as the tiles.",
     icon: "ShieldCheck",
   },
   {
-    title: "Regular Project Updates",
+    title: "Updates Without Chasing",
     description:
-      "Stay informed about your project's progress through regular updates and project communication.",
-    icon: "BellRing",
+      "Regular photo updates on WhatsApp, even if you live across town or overseas.",
+    icon: "MessageCircle",
   },
   {
-    title: "20+ Years of Construction Experience",
+    title: "One Team, One Point of Contact",
     description:
-      "With more than 20 years of experience in construction and renovation, Gowin BuildWorks brings practical knowledge and hands-on experience to residential and commercial projects across Bangalore.",
-    icon: "Landmark",
+      "Clear accountability across civil, plumbing, electrical and painting work.",
+    icon: "Users",
+  },
+  {
+    title: "Built for Bangalore Conditions",
+    description:
+      "Monsoon drainage, summer roof heat and hard-water plumbing are planned for from the start.",
+    icon: "CloudRain",
+  },
+  {
+    title: "Quality We Won't Compromise On",
+    description:
+      "We use proper materials and careful workmanship because shortcuts cost more later.",
+    icon: "Award",
   },
 ] as const;
 
 export const homeProcessSteps = [
   {
     step: "01",
-    title: "Tell Us About Your Project",
-    description: "Understand the property, requirements and scope.",
+    title: "Site Visit & Brief",
+    description:
+      "We visit your plot or property and understand what you want to build.",
   },
   {
     step: "02",
-    title: "Plan & Estimate",
+    title: "Plan & Scope Lock",
     description:
-      "Discuss the work required and develop the project scope and estimate.",
+      "We go through your drawings with you and list every material and specification in writing before work starts.",
   },
   {
     step: "03",
-    title: "Construction or Renovation",
+    title: "Estimate & Schedule",
     description:
-      "Execute the agreed work with regular communication throughout the project.",
+      "You get an itemised estimate and a stage-by-stage schedule. Construction starts once your approved plans are in hand.",
   },
   {
     step: "04",
-    title: "Complete & Handover",
-    description: "Finish the planned work and review the completed project.",
+    title: "Civil & Behind-the-Wall Work",
+    description:
+      "Foundation, structure, waterproofing, plumbing and electrical go in, with regular photo updates.",
+  },
+  {
+    step: "05",
+    title: "Finishing & Snag Check",
+    description:
+      "Flooring, painting, joinery and fixtures are completed and checked room by room.",
+  },
+  {
+    step: "06",
+    title: "Key Handover",
+    description: "We walk you through the finished home and hand over the keys.",
   },
 ] as const;
 
-export const homeTestimonials = [
-  {
-    quote:
-      "Having one team handle construction, plumbing, electrical, and finishing saved us months of coordination stress. Regular project updates kept us informed at every stage.",
-    name: "[Homeowner Name — Placeholder]",
-    project: "Residential Home Construction, Bangalore",
-  },
-  {
-    quote:
-      "Clear communication gave us complete clarity on the scope and progress of our project from start to handover.",
-    name: "[Client Name — Placeholder]",
-    project: "Turnkey Home Project, Bangalore",
-  },
-  {
-    quote:
-      "We engaged Gowin BuildWorks to renovate our home. They handled the civil, waterproofing, and painting works cleanly.",
-    name: "[Homeowner Name — Placeholder]",
-    project: "Home Renovation, Bangalore",
-  },
-];
+// PENDING OWNER CONFIRMATION — kept empty until verified client testimonials are supplied
+export const homeTestimonials: Array<{
+  quote: string;
+  name: string;
+  project: string;
+}> = [];
 
 export const homeFaqs = [
   {
-    question: "Do you provide home construction services in Bangalore?",
+    question: 'What does "turnkey home construction" include?',
     answer:
-      "Yes. Gowin BuildWorks provides home construction and turnkey construction services across Bangalore.",
+      "We take responsibility for the full build once your plans are approved: civil work, plumbing, electrical, waterproofing, painting and finishing, so you deal with one team rather than coordinating multiple contractors.",
   },
   {
-    question: "Do you handle complete home renovations?",
+    question: "How do I know the cost will not increase midway?",
     answer:
-      "Yes. We handle renovation projects along with related construction, waterproofing, painting, plumbing and electrical works based on the project's requirements.",
+      "Before work starts you receive an itemised estimate and a written list of materials and brands. Any changes you request later are priced and approved by you before we carry them out.",
   },
   {
-    question: "Do you provide turnkey home construction?",
+    question: "How do payments work?",
     answer:
-      "Yes. We provide turnkey home construction services for customers looking for a coordinated construction solution.",
+      "Payments are linked to completed stages of work, not to calendar dates, so you pay as visible progress happens on site.",
   },
   {
-    question: "Do you work on commercial construction projects?",
-    answer:
-      "Yes. Gowin BuildWorks also takes up commercial building and related construction works in Bangalore.",
+    question: "How will I track progress if I cannot visit daily?",
+    answer: "We send regular photo and progress updates on WhatsApp.",
   },
   {
-    question: "How much does home construction cost in Bangalore?",
+    question: "Do you take up renovations and repairs too?",
     answer:
-      "Construction cost depends on factors such as plot size, built-up area, design, materials, specifications, finishes and project requirements. Contact us to discuss your project and receive an estimate based on your requirements.",
+      "Yes. We handle home renovations, waterproofing, roof and terrace heat-proofing, painting, plumbing and electrical work across Bangalore.",
   },
   {
-    question: "Which areas of Bangalore do you serve?",
+    question: "Do you handle BBMP or BDA plan approvals?",
     answer:
-      "We serve customers across Bangalore and take up residential and commercial construction and renovation projects based on the project requirements.",
+      "No. Plan sanction is arranged by the owner. Once you have approved plans in hand, we take it from there.",
+  },
+  {
+    // PENDING OWNER CONFIRMATION
+    question: "What happens if something needs fixing after handover?",
+    answer:
+      "Reach out to us and we will discuss it. Our team can advise on the best way to resolve it.",
   },
 ];

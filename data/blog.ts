@@ -27,7 +27,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "A transparent breakdown of structural, material, MEP, and finishing cost drivers for independent home construction in Bangalore.",
     category: "Cost & Budgeting",
-    author: "Gowin Buildworks Engineering Desk",
+    author: "Gowin Buildworks",
     publishedAt: "2026-01-15",
     readingTime: "6 min read",
     coverImage:
@@ -71,7 +71,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Comparing single-point turnkey home construction against labor-only or item-rate contracting in Bangalore.",
     category: "Planning & Strategy",
-    author: "Gowin Buildworks Engineering Desk",
+    author: "Gowin Buildworks",
     publishedAt: "2026-01-28",
     readingTime: "5 min read",
     coverImage:
@@ -92,7 +92,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "How Turnkey Home Construction Works",
         paragraphs: [
-          "With turnkey home construction in Bangalore, one engineering-led firm takes unified responsibility from design and approvals coordination through civil structure, MEP, and finishing.",
+          "With turnkey home construction in Bangalore, one contractor team takes unified responsibility once your approved plans are in hand—handling civil structure, waterproofing, plumbing, electrical, painting, and finishing.",
         ],
         bullets: [
           "Single-point accountability: No finger-pointing between architect, structural engineer, and site mason.",
@@ -114,7 +114,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "A practical checklist of Khata, building plan sanction, and utility connections required before building in Bengaluru.",
     category: "Approvals & Compliance",
-    author: "Gowin Buildworks Engineering Desk",
+    author: "Gowin Buildworks",
     publishedAt: "2026-02-05",
     readingTime: "6 min read",
     coverImage:
@@ -132,9 +132,9 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "2. Building Plan Sanction (BBMP / BDA / Local Authority)",
+        heading: "2. Building Plan Sanction (Arranged by the Owner)",
         paragraphs: [
-          "Your architect prepares sanction drawings showing plot boundaries, road width, setbacks, parking layout, and rainwater harvesting provisions in accordance with Bangalore's Zoning Regulations and Building Bye-Laws.",
+          "Before construction begins, the property owner arranges building plan sanction (through BBMP, BDA, or the applicable local authority) showing plot boundaries, road width, setbacks, parking layout, and rainwater harvesting provisions in accordance with Bangalore's Zoning Regulations and Building Bye-Laws. Once your approved plans are in hand, Gowin Buildworks begins site execution.",
         ],
         bullets: [
           "Verify accurate road-width measurements and setback margins on site.",
